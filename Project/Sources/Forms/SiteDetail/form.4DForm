@@ -1,0 +1,490 @@
+{
+  "$4d": {
+    "version": "1",
+    "kind": "form"
+  },
+  "windowSizingX": "fixed",
+  "windowSizingY": "fixed",
+  "windowMinWidth": 0,
+  "windowMinHeight": 0,
+  "windowMaxWidth": 32767,
+  "windowMaxHeight": 32767,
+  "rightMargin": 0,
+  "bottomMargin": 20,
+  "events": [
+    "onLoad"
+  ],
+  "windowTitle": "現場情報",
+  "destination": "detailScreen",
+  "method": "method.4dm",
+  "pages": [
+    {
+      "objects": {}
+    },
+    {
+      "objects": {
+        "headerRect": {
+          "type": "rectangle",
+          "left": 0,
+          "top": 0,
+          "width": 720,
+          "height": 56,
+          "fill": "#2C3E50",
+          "stroke": "#2C3E50"
+        },
+        "headerTitle": {
+          "type": "text",
+          "text": "現場情報",
+          "left": 20,
+          "top": 14,
+          "width": 200,
+          "height": 28,
+          "fontSize": 20,
+          "fontWeight": "bold",
+          "stroke": "#FFFFFF"
+        },
+        "workerCount": {
+          "type": "input",
+          "dataSource": "Form.workerCount",
+          "dataSourceTypeHint": "text",
+          "left": 620,
+          "top": 14,
+          "width": 80,
+          "height": 26,
+          "enterable": false,
+          "borderStyle": "none",
+          "hideFocusRing": true,
+          "textAlign": "right",
+          "stroke": "#FFFFFF",
+          "fill": "transparent",
+          "multiline": "no"
+        },
+        "lbl0": {
+          "type": "text",
+          "text": "事業所の名称",
+          "left": 20,
+          "top": 74,
+          "width": 110,
+          "height": 22
+        },
+        "in0": {
+          "type": "input",
+          "dataSource": "Form.site.officeName",
+          "dataSourceTypeHint": "text",
+          "left": 140,
+          "top": 72,
+          "width": 360,
+          "height": 26
+        },
+        "lbl1": {
+          "type": "text",
+          "text": "所長名",
+          "left": 20,
+          "top": 108,
+          "width": 110,
+          "height": 22
+        },
+        "in1": {
+          "type": "input",
+          "dataSource": "Form.site.chiefName",
+          "dataSourceTypeHint": "text",
+          "left": 140,
+          "top": 106,
+          "width": 360,
+          "height": 26
+        },
+        "lbl2": {
+          "type": "text",
+          "text": "現場名",
+          "left": 20,
+          "top": 142,
+          "width": 110,
+          "height": 22
+        },
+        "in2": {
+          "type": "input",
+          "dataSource": "Form.site.siteName",
+          "dataSourceTypeHint": "text",
+          "left": 140,
+          "top": 140,
+          "width": 360,
+          "height": 26
+        },
+        "lbl3": {
+          "type": "text",
+          "text": "一次会社名",
+          "left": 20,
+          "top": 176,
+          "width": 110,
+          "height": 22
+        },
+        "in3": {
+          "type": "input",
+          "dataSource": "Form.site.primaryCompany",
+          "dataSourceTypeHint": "text",
+          "left": 140,
+          "top": 174,
+          "width": 360,
+          "height": 26
+        },
+        "lbl4": {
+          "type": "text",
+          "text": "一次代表者名",
+          "left": 20,
+          "top": 210,
+          "width": 110,
+          "height": 22
+        },
+        "in4": {
+          "type": "input",
+          "dataSource": "Form.site.primaryRep",
+          "dataSourceTypeHint": "text",
+          "left": 140,
+          "top": 208,
+          "width": 360,
+          "height": 26
+        },
+        "lbl5": {
+          "type": "text",
+          "text": "N次",
+          "left": 20,
+          "top": 244,
+          "width": 110,
+          "height": 22
+        },
+        "in5": {
+          "type": "input",
+          "dataSource": "Form.site.nthOrder",
+          "dataSourceTypeHint": "text",
+          "left": 140,
+          "top": 242,
+          "width": 360,
+          "height": 26
+        },
+        "lbl6": {
+          "type": "text",
+          "text": "N次会社名",
+          "left": 20,
+          "top": 278,
+          "width": 110,
+          "height": 22
+        },
+        "in6": {
+          "type": "input",
+          "dataSource": "Form.site.nthCompany",
+          "dataSourceTypeHint": "text",
+          "left": 140,
+          "top": 276,
+          "width": 360,
+          "height": 26
+        },
+        "lbl7": {
+          "type": "text",
+          "text": "N次代表者名",
+          "left": 20,
+          "top": 312,
+          "width": 110,
+          "height": 22
+        },
+        "in7": {
+          "type": "input",
+          "dataSource": "Form.site.nthRep",
+          "dataSourceTypeHint": "text",
+          "left": 140,
+          "top": 310,
+          "width": 360,
+          "height": 26
+        },
+        "lbl8": {
+          "type": "text",
+          "text": "備考",
+          "left": 20,
+          "top": 346,
+          "width": 110,
+          "height": 22
+        },
+        "in8": {
+          "type": "input",
+          "dataSource": "Form.site.note",
+          "dataSourceTypeHint": "text",
+          "left": 140,
+          "top": 344,
+          "width": 360,
+          "height": 48,
+          "multiline": "yes",
+          "wordwrap": "normal"
+        },
+        "chkPrimary": {
+          "type": "checkbox",
+          "text": "一次会社は自社名を利用",
+          "dataSource": "Form.sitePrimaryUseOwn",
+          "dataSourceTypeHint": "boolean",
+          "left": 140,
+          "top": 404,
+          "width": 220,
+          "height": 24
+        },
+        "chkNth": {
+          "type": "checkbox",
+          "text": "N次会社は自社名を利用",
+          "dataSource": "Form.siteNthUseOwn",
+          "dataSourceTypeHint": "boolean",
+          "left": 380,
+          "top": 404,
+          "width": 220,
+          "height": 24
+        },
+        "lblEff": {
+          "type": "text",
+          "text": "名簿ヘッダ表示",
+          "left": 20,
+          "top": 436,
+          "width": 200,
+          "height": 22
+        },
+        "effText": {
+          "type": "text",
+          "text": "一次: ",
+          "left": 140,
+          "top": 436,
+          "width": 400,
+          "height": 22
+        },
+        "effLbl_effectivePrimaryCompany": {
+          "type": "text",
+          "text": "一次会社名: ",
+          "left": 140,
+          "top": 464,
+          "width": 110,
+          "height": 20
+        },
+        "eff_effectivePrimaryCompany": {
+          "type": "input",
+          "dataSource": "Form.effectivePrimaryCompany",
+          "dataSourceTypeHint": "text",
+          "left": 250,
+          "top": 462,
+          "width": 290,
+          "height": 24,
+          "enterable": false,
+          "borderStyle": "none",
+          "hideFocusRing": true,
+          "multiline": "no"
+        },
+        "effLbl_effectivePrimaryRep": {
+          "type": "text",
+          "text": "一次代表者名: ",
+          "left": 140,
+          "top": 494,
+          "width": 110,
+          "height": 20
+        },
+        "eff_effectivePrimaryRep": {
+          "type": "input",
+          "dataSource": "Form.effectivePrimaryRep",
+          "dataSourceTypeHint": "text",
+          "left": 250,
+          "top": 492,
+          "width": 290,
+          "height": 24,
+          "enterable": false,
+          "borderStyle": "none",
+          "hideFocusRing": true,
+          "multiline": "no"
+        },
+        "effLbl_effectiveNthLabel": {
+          "type": "text",
+          "text": "N次: ",
+          "left": 140,
+          "top": 524,
+          "width": 110,
+          "height": 20
+        },
+        "eff_effectiveNthLabel": {
+          "type": "input",
+          "dataSource": "Form.effectiveNthLabel",
+          "dataSourceTypeHint": "text",
+          "left": 250,
+          "top": 522,
+          "width": 290,
+          "height": 24,
+          "enterable": false,
+          "borderStyle": "none",
+          "hideFocusRing": true,
+          "multiline": "no"
+        },
+        "effLbl_effectiveNthCompany": {
+          "type": "text",
+          "text": "N次会社名: ",
+          "left": 140,
+          "top": 554,
+          "width": 110,
+          "height": 20
+        },
+        "eff_effectiveNthCompany": {
+          "type": "input",
+          "dataSource": "Form.effectiveNthCompany",
+          "dataSourceTypeHint": "text",
+          "left": 250,
+          "top": 552,
+          "width": 290,
+          "height": 24,
+          "enterable": false,
+          "borderStyle": "none",
+          "hideFocusRing": true,
+          "multiline": "no"
+        },
+        "effLbl_effectiveNthRep": {
+          "type": "text",
+          "text": "N次代表者名: ",
+          "left": 140,
+          "top": 584,
+          "width": 110,
+          "height": 20
+        },
+        "eff_effectiveNthRep": {
+          "type": "input",
+          "dataSource": "Form.effectiveNthRep",
+          "dataSourceTypeHint": "text",
+          "left": 250,
+          "top": 582,
+          "width": 290,
+          "height": 24,
+          "enterable": false,
+          "borderStyle": "none",
+          "hideFocusRing": true,
+          "multiline": "no"
+        },
+        "lblWorkers": {
+          "type": "text",
+          "text": "作業員（入場）",
+          "left": 20,
+          "top": 620,
+          "width": 200,
+          "height": 22
+        },
+        "entryCount": {
+          "type": "input",
+          "dataSource": "Form.workerCount",
+          "dataSourceTypeHint": "text",
+          "left": 620,
+          "top": 620,
+          "width": 80,
+          "height": 24,
+          "enterable": false,
+          "borderStyle": "none",
+          "hideFocusRing": true,
+          "textAlign": "right",
+          "multiline": "no"
+        },
+        "workerList": {
+          "type": "listbox",
+          "left": 20,
+          "top": 646,
+          "width": 680,
+          "height": 150,
+          "resizingMode": "legacy",
+          "currentItemSource": "Form.selectedWorker",
+          "events": [
+            "onDoubleClick"
+          ],
+          "method": "ObjectMethods/workerList.4dm",
+          "columns": [
+            {
+              "name": "c1",
+              "dataSource": "This.name",
+              "width": 120,
+              "minWidth": 80,
+              "truncateMode": "none",
+              "header": {
+                "name": "h1",
+                "text": "氏名"
+              }
+            },
+            {
+              "name": "c2",
+              "dataSource": "This.nameKana",
+              "width": 120,
+              "minWidth": 80,
+              "truncateMode": "none",
+              "header": {
+                "name": "h2",
+                "text": "ふりがな"
+              }
+            },
+            {
+              "name": "c3",
+              "dataSource": "This.occupation",
+              "width": 100,
+              "minWidth": 60,
+              "truncateMode": "none",
+              "header": {
+                "name": "h3",
+                "text": "職種"
+              }
+            },
+            {
+              "name": "c4",
+              "dataSource": "This.entryDate",
+              "width": 100,
+              "minWidth": 80,
+              "truncateMode": "none",
+              "header": {
+                "name": "h4",
+                "text": "入場年月日"
+              }
+            },
+            {
+              "name": "c5",
+              "dataSource": "This.trainingDate",
+              "width": 120,
+              "minWidth": 90,
+              "truncateMode": "none",
+              "header": {
+                "name": "h5",
+                "text": "受入教育実施年月日"
+              }
+            }
+          ],
+          "dataSource": "Form.workers",
+          "listboxType": "collection"
+        },
+        "btnRoster": {
+          "type": "button",
+          "text": "名簿を表示",
+          "left": 20,
+          "top": 808,
+          "width": 110,
+          "height": 32,
+          "method": "ObjectMethods/btnRoster.4dm",
+          "events": [
+            "onClick"
+          ]
+        },
+        "btnSave": {
+          "type": "button",
+          "text": "保存",
+          "left": 500,
+          "top": 808,
+          "width": 80,
+          "height": 32,
+          "method": "ObjectMethods/btnSave.4dm",
+          "events": [
+            "onClick"
+          ]
+        },
+        "btnClose": {
+          "type": "button",
+          "text": "閉じる",
+          "left": 620,
+          "top": 808,
+          "width": 80,
+          "height": 32,
+          "action": "cancel"
+        }
+      }
+    }
+  ],
+  "colorScheme": "light",
+  "menuBar": "Menu Bar #1"
+}

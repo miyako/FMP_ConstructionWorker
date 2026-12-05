@@ -1,0 +1,158 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE base SYSTEM "http://www.4d.com/dtd/2007/base.dtd" >
+<base name="FMP_ConstructionWorker" uuid="B0000000000000000000000000000000" collation_locale="ja">
+	<schema name="DEFAULT_SCHEMA"/>
+	<table name="Workers" uuid="A0010000000000000000000000000000" id="1">
+		<field name="id" uuid="F0010001000000000000000000000000" type="4" unique="true" autosequence="true" not_null="true" id="1"/>
+		<field name="fmId" uuid="F0010002000000000000000000000000" type="14" id="2"/>
+		<field name="name" uuid="F0010003000000000000000000000000" type="14" id="3"/>
+		<field name="nameKana" uuid="F0010004000000000000000000000000" type="14" id="4"/>
+		<field name="occupation" uuid="F0010005000000000000000000000000" type="14" id="5"/>
+		<field name="note" uuid="F0010006000000000000000000000000" type="14" id="6"/>
+		<field name="birthDate" uuid="F0010007000000000000000000000000" type="8" id="7"/>
+		<field name="experienceYears" uuid="F0010008000000000000000000000000" type="14" id="8"/>
+		<field name="healthInsurance" uuid="F0010009000000000000000000000000" type="14" id="9"/>
+		<field name="pensionInsurance" uuid="46303031303030413030303030303030" type="14" id="10"/>
+		<field name="employmentInsurance" uuid="46303031303030423030303030303030" type="14" id="11"/>
+		<field name="foremanEducation" uuid="46303031303030433030303030303030" type="14" id="12"/>
+		<field name="skillTraining" uuid="46303031303030443030303030303030" type="14" id="13"/>
+		<field name="license" uuid="46303031303030453030303030303030" type="14" id="14"/>
+		<field name="remarks" uuid="46303031303030463030303030303030" type="14" id="15"/>
+		<field name="hireDate" uuid="F0010010000000000000000000000000" type="8" id="16"/>
+		<field name="address" uuid="F0010011000000000000000000000000" type="14" id="17"/>
+		<field name="addressTel" uuid="F0010012000000000000000000000000" type="14" id="18"/>
+		<field name="familyContact" uuid="F0010013000000000000000000000000" type="14" id="19"/>
+		<field name="familyTel" uuid="F0010014000000000000000000000000" type="14" id="20"/>
+		<field name="lastCheckupDate" uuid="F0010015000000000000000000000000" type="8" id="21"/>
+		<field name="bpLow" uuid="F0010016000000000000000000000000" type="14" id="22"/>
+		<field name="bpHigh" uuid="F0010017000000000000000000000000" type="14" id="23"/>
+		<field name="bloodType" uuid="F0010018000000000000000000000000" type="14" id="24"/>
+		<field name="specialCheckupDate" uuid="F0010019000000000000000000000000" type="8" id="25"/>
+		<field name="specialCheckupType" uuid="46303031303031413030303030303030" type="14" id="26"/>
+		<field name="employmentInsuranceNumber" uuid="46303031303031423030303030303030" type="14" id="27"/>
+		<field name="kentaiBook" uuid="46303031303031433030303030303030" type="14" id="28"/>
+		<field name="postalCode" uuid="46303031303031443030303030303030" type="14" id="29"/>
+		<field name="createdStamp" uuid="46303031303031453030303030303030" type="14" id="30"/>
+		<field name="createdBy" uuid="46303031303031463030303030303030" type="14" id="31"/>
+		<field name="updatedStamp" uuid="F0010020000000000000000000000000" type="14" id="32"/>
+		<field name="updatedBy" uuid="F0010021000000000000000000000000" type="14" id="33"/>
+		<primary_key field_name="id" field_uuid="F0010001000000000000000000000000"/>
+		<table_extra>
+			<comment format="text">作業員 (FileMaker: 作業員). fmId keeps the original FileMaker 主キー UUID verbatim. Dates are real 4D dates (the source stored them as text).</comment>
+		</table_extra>
+	</table>
+	<table name="Sites" uuid="A0020000000000000000000000000000" id="2">
+		<field name="id" uuid="F0020001000000000000000000000000" type="4" unique="true" autosequence="true" not_null="true" id="1"/>
+		<field name="fmId" uuid="F0020002000000000000000000000000" type="14" id="2"/>
+		<field name="officeName" uuid="F0020003000000000000000000000000" type="14" id="3"/>
+		<field name="chiefName" uuid="F0020004000000000000000000000000" type="14" id="4"/>
+		<field name="primaryCompany" uuid="F0020005000000000000000000000000" type="14" id="5"/>
+		<field name="primaryRep" uuid="F0020006000000000000000000000000" type="14" id="6"/>
+		<field name="nthCompany" uuid="F0020007000000000000000000000000" type="14" id="7"/>
+		<field name="nthRep" uuid="F0020008000000000000000000000000" type="14" id="8"/>
+		<field name="nthOrder" uuid="F0020009000000000000000000000000" type="14" id="9"/>
+		<field name="siteName" uuid="46303032303030413030303030303030" type="14" id="10"/>
+		<field name="note" uuid="46303032303030423030303030303030" type="14" id="11"/>
+		<field name="nthUseOwn" uuid="46303032303030433030303030303030" type="1" id="12"/>
+		<field name="primaryUseOwn" uuid="46303032303030443030303030303030" type="1" id="13"/>
+		<field name="createdStamp" uuid="46303032303030453030303030303030" type="14" id="14"/>
+		<field name="createdBy" uuid="46303032303030463030303030303030" type="14" id="15"/>
+		<field name="updatedStamp" uuid="F0020010000000000000000000000000" type="14" id="16"/>
+		<field name="updatedBy" uuid="F0020011000000000000000000000000" type="14" id="17"/>
+		<primary_key field_name="id" field_uuid="F0020001000000000000000000000000"/>
+		<table_extra>
+			<comment format="text">現場 (FileMaker: 現場). The FileMaker _flg_*_自社名利用 checkboxes became nthUseOwn/primaryUseOwn; the c_* calculation columns are recomputed in the forms.</comment>
+		</table_extra>
+	</table>
+	<table name="SiteEntries" uuid="A0030000000000000000000000000000" id="3">
+		<field name="id" uuid="F0030001000000000000000000000000" type="4" unique="true" autosequence="true" not_null="true" id="1"/>
+		<field name="fmId" uuid="F0030002000000000000000000000000" type="14" id="2"/>
+		<field name="siteID" uuid="F0030003000000000000000000000000" type="4" id="3"/>
+		<field name="siteFmRef" uuid="F0030004000000000000000000000000" type="14" id="4"/>
+		<field name="workerID" uuid="F0030005000000000000000000000000" type="4" id="5"/>
+		<field name="workerFmRef" uuid="F0030006000000000000000000000000" type="14" id="6"/>
+		<field name="entryDate" uuid="F0030007000000000000000000000000" type="8" id="7"/>
+		<field name="trainingDate" uuid="F0030008000000000000000000000000" type="8" id="8"/>
+		<field name="sameAsEntry" uuid="F0030009000000000000000000000000" type="1" id="9"/>
+		<field name="createdStamp" uuid="46303033303030413030303030303030" type="14" id="10"/>
+		<field name="createdBy" uuid="46303033303030423030303030303030" type="14" id="11"/>
+		<field name="updatedStamp" uuid="46303033303030433030303030303030" type="14" id="12"/>
+		<field name="updatedBy" uuid="46303033303030443030303030303030" type="14" id="13"/>
+		<primary_key field_name="id" field_uuid="F0030001000000000000000000000000"/>
+		<table_extra>
+			<comment format="text">入場 (FileMaker: 入場) — worker x site join. siteID/workerID resolve the verbatim UUIDs through Sites.fmId / Workers.fmId at import time. The FileMaker c_受入教育実施年月日 calculation (entryDate when _flg_入場年月日と同じ) is recomputed in the forms.</comment>
+		</table_extra>
+	</table>
+	<table name="AppSettings" uuid="A0040000000000000000000000000000" id="4">
+		<field name="id" uuid="F0040001000000000000000000000000" type="4" unique="true" autosequence="true" not_null="true" id="1"/>
+		<field name="fmId" uuid="F0040002000000000000000000000000" type="14" id="2"/>
+		<field name="systemTitle" uuid="F0040003000000000000000000000000" type="14" id="3"/>
+		<field name="companyName" uuid="F0040004000000000000000000000000" type="14" id="4"/>
+		<field name="representativeName" uuid="F0040005000000000000000000000000" type="14" id="5"/>
+		<field name="createdStamp" uuid="F0040006000000000000000000000000" type="14" id="6"/>
+		<field name="createdBy" uuid="F0040007000000000000000000000000" type="14" id="7"/>
+		<field name="updatedStamp" uuid="F0040008000000000000000000000000" type="14" id="8"/>
+		<field name="updatedBy" uuid="F0040009000000000000000000000000" type="14" id="9"/>
+		<primary_key field_name="id" field_uuid="F0040001000000000000000000000000"/>
+		<table_extra>
+			<comment format="text">systemDefault (FileMaker: systemDefault) — single-row app/company settings feeding the roster header. The source システムロゴ container field was not extracted (see Documentation/Port-mapping.md).</comment>
+		</table_extra>
+	</table>
+	<relation uuid="D0010000000000000000000000000000" name_Nto1="worker" name_1toN="entries" state="1" integrity="reject">
+		<related_field kind="source">
+			<field_ref uuid="F0030005000000000000000000000000" name="workerID">
+				<table_ref uuid="A0030000000000000000000000000000" name="SiteEntries"/>
+			</field_ref>
+		</related_field>
+		<related_field kind="destination">
+			<field_ref uuid="F0010001000000000000000000000000" name="id">
+				<table_ref uuid="A0010000000000000000000000000000" name="Workers"/>
+			</field_ref>
+		</related_field>
+	</relation>
+	<relation uuid="D0020000000000000000000000000000" name_Nto1="site" name_1toN="entries" state="1" integrity="reject">
+		<related_field kind="source">
+			<field_ref uuid="F0030003000000000000000000000000" name="siteID">
+				<table_ref uuid="A0030000000000000000000000000000" name="SiteEntries"/>
+			</field_ref>
+		</related_field>
+		<related_field kind="destination">
+			<field_ref uuid="F0020001000000000000000000000000" name="id">
+				<table_ref uuid="A0020000000000000000000000000000" name="Sites"/>
+			</field_ref>
+		</related_field>
+	</relation>
+	<index kind="regular" unique_keys="true" uuid="C0010001000000000000000000000000" type="7">
+		<field_ref uuid="F0010001000000000000000000000000" name="id">
+			<table_ref uuid="A0010000000000000000000000000000" name="Workers"/>
+		</field_ref>
+	</index>
+	<index kind="regular" unique_keys="true" uuid="C0020001000000000000000000000000" type="7">
+		<field_ref uuid="F0020001000000000000000000000000" name="id">
+			<table_ref uuid="A0020000000000000000000000000000" name="Sites"/>
+		</field_ref>
+	</index>
+	<index kind="regular" unique_keys="true" uuid="C0030001000000000000000000000000" type="7">
+		<field_ref uuid="F0030001000000000000000000000000" name="id">
+			<table_ref uuid="A0030000000000000000000000000000" name="SiteEntries"/>
+		</field_ref>
+	</index>
+	<index kind="regular" uuid="C0030003000000000000000000000000" type="3">
+		<field_ref uuid="F0030003000000000000000000000000" name="siteID">
+			<table_ref uuid="A0030000000000000000000000000000" name="SiteEntries"/>
+		</field_ref>
+	</index>
+	<index kind="regular" uuid="C0030005000000000000000000000000" type="3">
+		<field_ref uuid="F0030005000000000000000000000000" name="workerID">
+			<table_ref uuid="A0030000000000000000000000000000" name="SiteEntries"/>
+		</field_ref>
+	</index>
+	<index kind="regular" unique_keys="true" uuid="C0040001000000000000000000000000" type="7">
+		<field_ref uuid="F0040001000000000000000000000000" name="id">
+			<table_ref uuid="A0040000000000000000000000000000" name="AppSettings"/>
+		</field_ref>
+	</index>
+	<base_extra>
+		<journal_file journal_file_enabled="true"/>
+	</base_extra>
+</base>

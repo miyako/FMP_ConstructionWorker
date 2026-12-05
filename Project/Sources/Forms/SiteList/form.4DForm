@@ -1,0 +1,188 @@
+{
+  "$4d": {
+    "version": "1",
+    "kind": "form"
+  },
+  "windowSizingX": "fixed",
+  "windowSizingY": "fixed",
+  "windowMinWidth": 0,
+  "windowMinHeight": 0,
+  "windowMaxWidth": 32767,
+  "windowMaxHeight": 32767,
+  "rightMargin": 0,
+  "bottomMargin": 20,
+  "events": [
+    "onLoad"
+  ],
+  "windowTitle": "現場一覧",
+  "destination": "detailScreen",
+  "method": "method.4dm",
+  "pages": [
+    {
+      "objects": {}
+    },
+    {
+      "objects": {
+        "headerRect": {
+          "type": "rectangle",
+          "left": 0,
+          "top": 0,
+          "width": 640,
+          "height": 56,
+          "fill": "#2C3E50",
+          "stroke": "#2C3E50"
+        },
+        "headerTitle": {
+          "type": "text",
+          "text": "現場一覧",
+          "left": 20,
+          "top": 14,
+          "width": 200,
+          "height": 28,
+          "fontSize": 20,
+          "fontWeight": "bold",
+          "stroke": "#FFFFFF"
+        },
+        "countLabel": {
+          "type": "input",
+          "dataSource": "Form.countText",
+          "dataSourceTypeHint": "text",
+          "left": 556,
+          "top": 14,
+          "width": 64,
+          "height": 26,
+          "enterable": false,
+          "borderStyle": "none",
+          "hideFocusRing": true,
+          "textAlign": "right",
+          "stroke": "#FFFFFF",
+          "fill": "transparent",
+          "multiline": "no"
+        },
+        "siteList": {
+          "type": "listbox",
+          "left": 20,
+          "top": 72,
+          "width": 600,
+          "height": 372,
+          "resizingMode": "legacy",
+          "currentItemSource": "Form.selectedSite",
+          "events": [
+            "onDoubleClick"
+          ],
+          "method": "ObjectMethods/siteList.4dm",
+          "columns": [
+            {
+              "name": "colSiteName",
+              "dataSource": "This.siteName",
+              "width": 160,
+              "minWidth": 100,
+              "truncateMode": "none",
+              "header": {
+                "name": "hdrSiteName",
+                "text": "現場名"
+              }
+            },
+            {
+              "name": "colOffice",
+              "dataSource": "This.officeName",
+              "width": 140,
+              "minWidth": 90,
+              "truncateMode": "none",
+              "header": {
+                "name": "hdrOffice",
+                "text": "事業所の名称"
+              }
+            },
+            {
+              "name": "colChief",
+              "dataSource": "This.chiefName",
+              "width": 120,
+              "minWidth": 80,
+              "truncateMode": "none",
+              "header": {
+                "name": "hdrChief",
+                "text": "所長名"
+              }
+            },
+            {
+              "name": "colCompany",
+              "dataSource": "This.primaryCompany",
+              "width": 110,
+              "minWidth": 70,
+              "truncateMode": "none",
+              "header": {
+                "name": "hdrCompany",
+                "text": "一次会社名"
+              }
+            },
+            {
+              "name": "colNth",
+              "dataSource": "This.nthKanji",
+              "width": 40,
+              "minWidth": 30,
+              "truncateMode": "none",
+              "horizontalAlignment": "center",
+              "header": {
+                "name": "hdrNth",
+                "text": "N次"
+              }
+            },
+            {
+              "name": "colCount",
+              "dataSource": "This.workerCount",
+              "width": 60,
+              "minWidth": 45,
+              "truncateMode": "none",
+              "horizontalAlignment": "center",
+              "header": {
+                "name": "hdrCount",
+                "text": "作業員数"
+              }
+            }
+          ],
+          "dataSource": "Form.sites",
+          "listboxType": "collection"
+        },
+        "btnAdd": {
+          "type": "button",
+          "text": "現場を追加",
+          "left": 20,
+          "top": 460,
+          "width": 110,
+          "height": 32,
+          "events": [
+            "onClick"
+          ],
+          "method": "ObjectMethods/btnAdd.4dm"
+        },
+        "btnRoster": {
+          "type": "button",
+          "text": "名簿",
+          "left": 140,
+          "top": 460,
+          "width": 70,
+          "height": 32,
+          "events": [
+            "onClick"
+          ],
+          "method": "ObjectMethods/btnRoster.4dm"
+        },
+        "btnOpen": {
+          "type": "button",
+          "text": "開く",
+          "left": 540,
+          "top": 460,
+          "width": 80,
+          "height": 32,
+          "events": [
+            "onClick"
+          ],
+          "method": "ObjectMethods/btnOpen.4dm"
+        }
+      }
+    }
+  ],
+  "colorScheme": "light",
+  "menuBar": "Menu Bar #1"
+}

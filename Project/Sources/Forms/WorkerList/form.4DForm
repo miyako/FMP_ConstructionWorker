@@ -1,0 +1,199 @@
+{
+  "$4d": {
+    "version": "1",
+    "kind": "form"
+  },
+  "windowSizingX": "fixed",
+  "windowSizingY": "fixed",
+  "windowMinWidth": 0,
+  "windowMinHeight": 0,
+  "windowMaxWidth": 32767,
+  "windowMaxHeight": 32767,
+  "rightMargin": 0,
+  "bottomMargin": 20,
+  "events": [
+    "onLoad"
+  ],
+  "windowTitle": "作業員一覧",
+  "destination": "detailScreen",
+  "method": "method.4dm",
+  "pages": [
+    {
+      "objects": {}
+    },
+    {
+      "objects": {
+        "headerRect": {
+          "type": "rectangle",
+          "left": 0,
+          "top": 0,
+          "width": 640,
+          "height": 56,
+          "fill": "#2C3E50",
+          "stroke": "#2C3E50"
+        },
+        "headerTitle": {
+          "type": "text",
+          "text": "作業員一覧",
+          "left": 20,
+          "top": 14,
+          "width": 200,
+          "height": 28,
+          "fontSize": 20,
+          "fontWeight": "bold",
+          "stroke": "#FFFFFF"
+        },
+        "countLabel": {
+          "type": "input",
+          "dataSource": "Form.countText",
+          "dataSourceTypeHint": "text",
+          "left": 556,
+          "top": 14,
+          "width": 64,
+          "height": 26,
+          "enterable": false,
+          "borderStyle": "none",
+          "hideFocusRing": true,
+          "textAlign": "right",
+          "stroke": "#FFFFFF",
+          "fill": "transparent",
+          "multiline": "no"
+        },
+        "searchInput": {
+          "type": "input",
+          "dataSource": "Form.searchText",
+          "dataSourceTypeHint": "text",
+          "placeholder": "氏名・ふりがな・職種で検索",
+          "left": 20,
+          "top": 68,
+          "width": 300,
+          "height": 26,
+          "multiline": "no"
+        },
+        "btnSearch": {
+          "type": "button",
+          "text": "検索",
+          "left": 330,
+          "top": 66,
+          "width": 70,
+          "height": 30,
+          "events": [
+            "onClick"
+          ],
+          "method": "ObjectMethods/btnSearch.4dm"
+        },
+        "btnAll": {
+          "type": "button",
+          "text": "全て表示",
+          "left": 408,
+          "top": 66,
+          "width": 90,
+          "height": 30,
+          "events": [
+            "onClick"
+          ],
+          "method": "ObjectMethods/btnAll.4dm"
+        },
+        "workerList": {
+          "type": "listbox",
+          "left": 20,
+          "top": 104,
+          "width": 600,
+          "height": 340,
+          "resizingMode": "legacy",
+          "currentItemSource": "Form.selectedWorker",
+          "events": [
+            "onDoubleClick"
+          ],
+          "method": "ObjectMethods/workerList.4dm",
+          "columns": [
+            {
+              "name": "colName",
+              "dataSource": "This.name",
+              "width": 110,
+              "minWidth": 80,
+              "truncateMode": "none",
+              "header": {
+                "name": "hdrName",
+                "text": "氏名"
+              }
+            },
+            {
+              "name": "colKana",
+              "dataSource": "This.nameKana",
+              "width": 110,
+              "minWidth": 80,
+              "truncateMode": "none",
+              "header": {
+                "name": "hdrKana",
+                "text": "ふりがな"
+              }
+            },
+            {
+              "name": "colOccupation",
+              "dataSource": "This.occupation",
+              "width": 90,
+              "minWidth": 60,
+              "truncateMode": "none",
+              "header": {
+                "name": "hdrOccupation",
+                "text": "職種"
+              }
+            },
+            {
+              "name": "colAge",
+              "dataSource": "This.age",
+              "width": 60,
+              "minWidth": 50,
+              "truncateMode": "none",
+              "horizontalAlignment": "center",
+              "header": {
+                "name": "hdrAge",
+                "text": "年齢"
+              }
+            },
+            {
+              "name": "colSites",
+              "dataSource": "This.siteNames",
+              "width": 200,
+              "minWidth": 120,
+              "truncateMode": "withEllipsis",
+              "header": {
+                "name": "hdrSites",
+                "text": "現場"
+              }
+            }
+          ],
+          "dataSource": "Form.workers",
+          "listboxType": "collection"
+        },
+        "btnAdd": {
+          "type": "button",
+          "text": "作業員を追加",
+          "left": 20,
+          "top": 460,
+          "width": 120,
+          "height": 32,
+          "events": [
+            "onClick"
+          ],
+          "method": "ObjectMethods/btnAdd.4dm"
+        },
+        "btnOpen": {
+          "type": "button",
+          "text": "開く",
+          "left": 540,
+          "top": 460,
+          "width": 80,
+          "height": 32,
+          "events": [
+            "onClick"
+          ],
+          "method": "ObjectMethods/btnOpen.4dm"
+        }
+      }
+    }
+  ],
+  "colorScheme": "light",
+  "menuBar": "Menu Bar #1"
+}

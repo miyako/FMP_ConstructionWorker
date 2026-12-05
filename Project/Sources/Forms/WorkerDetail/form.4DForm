@@ -1,0 +1,644 @@
+{
+  "$4d": {
+    "version": "1",
+    "kind": "form"
+  },
+  "windowSizingX": "fixed",
+  "windowSizingY": "fixed",
+  "windowMinWidth": 0,
+  "windowMinHeight": 0,
+  "windowMaxWidth": 32767,
+  "windowMaxHeight": 32767,
+  "rightMargin": 0,
+  "bottomMargin": 20,
+  "events": [
+    "onLoad"
+  ],
+  "windowTitle": "作業員情報",
+  "destination": "detailScreen",
+  "method": "method.4dm",
+  "pages": [
+    {
+      "objects": {}
+    },
+    {
+      "objects": {
+        "headerRect": {
+          "type": "rectangle",
+          "left": 0,
+          "top": 0,
+          "width": 720,
+          "height": 56,
+          "fill": "#2C3E50",
+          "stroke": "#2C3E50"
+        },
+        "headerTitle": {
+          "type": "text",
+          "text": "作業員情報",
+          "left": 20,
+          "top": 14,
+          "width": 200,
+          "height": 28,
+          "fontSize": 20,
+          "fontWeight": "bold",
+          "stroke": "#FFFFFF"
+        },
+        "ageLabel": {
+          "type": "input",
+          "dataSource": "Form.ageText",
+          "dataSourceTypeHint": "text",
+          "left": 640,
+          "top": 14,
+          "width": 60,
+          "height": 26,
+          "enterable": false,
+          "borderStyle": "none",
+          "hideFocusRing": true,
+          "textAlign": "right",
+          "stroke": "#FFFFFF",
+          "fill": "transparent",
+          "multiline": "no"
+        },
+        "LLbl0": {
+          "type": "text",
+          "text": "氏名",
+          "left": 20,
+          "top": 74,
+          "width": 96,
+          "height": 22
+        },
+        "LIn0": {
+          "type": "input",
+          "dataSource": "Form.worker.name",
+          "dataSourceTypeHint": "text",
+          "left": 120,
+          "top": 72,
+          "width": 240,
+          "height": 26
+        },
+        "LLbl1": {
+          "type": "text",
+          "text": "ふりがな",
+          "left": 20,
+          "top": 108,
+          "width": 96,
+          "height": 22
+        },
+        "LIn1": {
+          "type": "input",
+          "dataSource": "Form.worker.nameKana",
+          "dataSourceTypeHint": "text",
+          "left": 120,
+          "top": 106,
+          "width": 240,
+          "height": 26
+        },
+        "LLbl2": {
+          "type": "text",
+          "text": "職種",
+          "left": 20,
+          "top": 142,
+          "width": 96,
+          "height": 22
+        },
+        "LIn2": {
+          "type": "input",
+          "dataSource": "Form.worker.occupation",
+          "dataSourceTypeHint": "text",
+          "left": 120,
+          "top": 140,
+          "width": 240,
+          "height": 26
+        },
+        "LLbl3": {
+          "type": "text",
+          "text": "生年月日",
+          "left": 20,
+          "top": 176,
+          "width": 96,
+          "height": 22
+        },
+        "LIn3": {
+          "type": "input",
+          "dataSource": "Form.worker.birthDate",
+          "dataSourceTypeHint": "date",
+          "left": 120,
+          "top": 174,
+          "width": 240,
+          "height": 26,
+          "dateFormat": "systemShort"
+        },
+        "LLbl4": {
+          "type": "text",
+          "text": "経験年数",
+          "left": 20,
+          "top": 210,
+          "width": 96,
+          "height": 22
+        },
+        "LIn4": {
+          "type": "input",
+          "dataSource": "Form.worker.experienceYears",
+          "dataSourceTypeHint": "text",
+          "left": 120,
+          "top": 208,
+          "width": 240,
+          "height": 26
+        },
+        "LLbl5": {
+          "type": "text",
+          "text": "雇入年月日",
+          "left": 20,
+          "top": 244,
+          "width": 96,
+          "height": 22
+        },
+        "LIn5": {
+          "type": "input",
+          "dataSource": "Form.worker.hireDate",
+          "dataSourceTypeHint": "date",
+          "left": 120,
+          "top": 242,
+          "width": 240,
+          "height": 26,
+          "dateFormat": "systemShort"
+        },
+        "LLbl6": {
+          "type": "text",
+          "text": "健康保険",
+          "left": 20,
+          "top": 278,
+          "width": 96,
+          "height": 22
+        },
+        "LIn6": {
+          "type": "input",
+          "dataSource": "Form.worker.healthInsurance",
+          "dataSourceTypeHint": "text",
+          "left": 120,
+          "top": 276,
+          "width": 240,
+          "height": 26
+        },
+        "LLbl7": {
+          "type": "text",
+          "text": "年金保険",
+          "left": 20,
+          "top": 312,
+          "width": 96,
+          "height": 22
+        },
+        "LIn7": {
+          "type": "input",
+          "dataSource": "Form.worker.pensionInsurance",
+          "dataSourceTypeHint": "text",
+          "left": 120,
+          "top": 310,
+          "width": 240,
+          "height": 26
+        },
+        "LLbl8": {
+          "type": "text",
+          "text": "雇用保険",
+          "left": 20,
+          "top": 346,
+          "width": 96,
+          "height": 22
+        },
+        "LIn8": {
+          "type": "input",
+          "dataSource": "Form.worker.employmentInsurance",
+          "dataSourceTypeHint": "text",
+          "left": 120,
+          "top": 344,
+          "width": 240,
+          "height": 26
+        },
+        "LLbl9": {
+          "type": "text",
+          "text": "雇用保険被保険者番号",
+          "left": 20,
+          "top": 380,
+          "width": 96,
+          "height": 22
+        },
+        "LIn9": {
+          "type": "input",
+          "dataSource": "Form.worker.employmentInsuranceNumber",
+          "dataSourceTypeHint": "text",
+          "left": 120,
+          "top": 378,
+          "width": 240,
+          "height": 26
+        },
+        "LLbl10": {
+          "type": "text",
+          "text": "建退共手帳所有の有無",
+          "left": 20,
+          "top": 414,
+          "width": 96,
+          "height": 22
+        },
+        "LIn10": {
+          "type": "input",
+          "dataSource": "Form.worker.kentaiBook",
+          "dataSourceTypeHint": "text",
+          "left": 120,
+          "top": 412,
+          "width": 240,
+          "height": 26
+        },
+        "LLbl11": {
+          "type": "text",
+          "text": "最近の健康診断日",
+          "left": 20,
+          "top": 448,
+          "width": 96,
+          "height": 22
+        },
+        "LIn11": {
+          "type": "input",
+          "dataSource": "Form.worker.lastCheckupDate",
+          "dataSourceTypeHint": "date",
+          "left": 120,
+          "top": 446,
+          "width": 240,
+          "height": 26,
+          "dateFormat": "systemShort"
+        },
+        "LLbl12": {
+          "type": "text",
+          "text": "血圧(下)",
+          "left": 20,
+          "top": 482,
+          "width": 96,
+          "height": 22
+        },
+        "LIn12": {
+          "type": "input",
+          "dataSource": "Form.worker.bpLow",
+          "dataSourceTypeHint": "text",
+          "left": 120,
+          "top": 480,
+          "width": 240,
+          "height": 26
+        },
+        "LLbl13": {
+          "type": "text",
+          "text": "血圧(上)",
+          "left": 20,
+          "top": 516,
+          "width": 96,
+          "height": 22
+        },
+        "LIn13": {
+          "type": "input",
+          "dataSource": "Form.worker.bpHigh",
+          "dataSourceTypeHint": "text",
+          "left": 120,
+          "top": 514,
+          "width": 240,
+          "height": 26
+        },
+        "LLbl14": {
+          "type": "text",
+          "text": "血液型",
+          "left": 20,
+          "top": 550,
+          "width": 96,
+          "height": 22
+        },
+        "LIn14": {
+          "type": "input",
+          "dataSource": "Form.worker.bloodType",
+          "dataSourceTypeHint": "text",
+          "left": 120,
+          "top": 548,
+          "width": 240,
+          "height": 26
+        },
+        "LLbl15": {
+          "type": "text",
+          "text": "特殊健康診断日",
+          "left": 20,
+          "top": 584,
+          "width": 96,
+          "height": 22
+        },
+        "LIn15": {
+          "type": "input",
+          "dataSource": "Form.worker.specialCheckupDate",
+          "dataSourceTypeHint": "date",
+          "left": 120,
+          "top": 582,
+          "width": 240,
+          "height": 26,
+          "dateFormat": "systemShort"
+        },
+        "LLbl16": {
+          "type": "text",
+          "text": "特殊健康診断種類",
+          "left": 20,
+          "top": 618,
+          "width": 96,
+          "height": 22
+        },
+        "LIn16": {
+          "type": "input",
+          "dataSource": "Form.worker.specialCheckupType",
+          "dataSourceTypeHint": "text",
+          "left": 120,
+          "top": 616,
+          "width": 240,
+          "height": 26
+        },
+        "LLbl17": {
+          "type": "text",
+          "text": "現住所郵便番号",
+          "left": 20,
+          "top": 652,
+          "width": 96,
+          "height": 22
+        },
+        "LIn17": {
+          "type": "input",
+          "dataSource": "Form.worker.postalCode",
+          "dataSourceTypeHint": "text",
+          "left": 120,
+          "top": 650,
+          "width": 240,
+          "height": 26
+        },
+        "LLbl18": {
+          "type": "text",
+          "text": "現住所",
+          "left": 20,
+          "top": 686,
+          "width": 96,
+          "height": 22
+        },
+        "LIn18": {
+          "type": "input",
+          "dataSource": "Form.worker.address",
+          "dataSourceTypeHint": "text",
+          "left": 120,
+          "top": 684,
+          "width": 240,
+          "height": 26
+        },
+        "LLbl19": {
+          "type": "text",
+          "text": "現住所TEL",
+          "left": 20,
+          "top": 720,
+          "width": 96,
+          "height": 22
+        },
+        "LIn19": {
+          "type": "input",
+          "dataSource": "Form.worker.addressTel",
+          "dataSourceTypeHint": "text",
+          "left": 120,
+          "top": 718,
+          "width": 240,
+          "height": 26
+        },
+        "RLbl0": {
+          "type": "text",
+          "text": "家族連絡先",
+          "left": 380,
+          "top": 74,
+          "width": 96,
+          "height": 22
+        },
+        "RIn0": {
+          "type": "input",
+          "dataSource": "Form.worker.familyContact",
+          "dataSourceTypeHint": "text",
+          "left": 480,
+          "top": 72,
+          "width": 240,
+          "height": 26
+        },
+        "RLbl1": {
+          "type": "text",
+          "text": "家族連絡先TEL",
+          "left": 380,
+          "top": 108,
+          "width": 96,
+          "height": 22
+        },
+        "RIn1": {
+          "type": "input",
+          "dataSource": "Form.worker.familyTel",
+          "dataSourceTypeHint": "text",
+          "left": 480,
+          "top": 106,
+          "width": 240,
+          "height": 26
+        },
+        "RLbl2": {
+          "type": "text",
+          "text": "特記事項",
+          "left": 380,
+          "top": 142,
+          "width": 96,
+          "height": 22
+        },
+        "RIn2": {
+          "type": "input",
+          "dataSource": "Form.worker.note",
+          "dataSourceTypeHint": "text",
+          "left": 480,
+          "top": 140,
+          "width": 240,
+          "height": 52,
+          "multiline": "yes",
+          "wordwrap": "normal"
+        },
+        "RLbl3": {
+          "type": "text",
+          "text": "雇入職長特別教育",
+          "left": 380,
+          "top": 202,
+          "width": 96,
+          "height": 22
+        },
+        "RIn3": {
+          "type": "input",
+          "dataSource": "Form.worker.foremanEducation",
+          "dataSourceTypeHint": "text",
+          "left": 480,
+          "top": 200,
+          "width": 240,
+          "height": 64,
+          "multiline": "yes",
+          "wordwrap": "normal"
+        },
+        "RLbl4": {
+          "type": "text",
+          "text": "技能講習",
+          "left": 380,
+          "top": 274,
+          "width": 96,
+          "height": 22
+        },
+        "RIn4": {
+          "type": "input",
+          "dataSource": "Form.worker.skillTraining",
+          "dataSourceTypeHint": "text",
+          "left": 480,
+          "top": 272,
+          "width": 240,
+          "height": 64,
+          "multiline": "yes",
+          "wordwrap": "normal"
+        },
+        "RLbl5": {
+          "type": "text",
+          "text": "免許",
+          "left": 380,
+          "top": 346,
+          "width": 96,
+          "height": 22
+        },
+        "RIn5": {
+          "type": "input",
+          "dataSource": "Form.worker.license",
+          "dataSourceTypeHint": "text",
+          "left": 480,
+          "top": 344,
+          "width": 240,
+          "height": 52,
+          "multiline": "yes",
+          "wordwrap": "normal"
+        },
+        "RLbl6": {
+          "type": "text",
+          "text": "備考",
+          "left": 380,
+          "top": 406,
+          "width": 96,
+          "height": 22
+        },
+        "RIn6": {
+          "type": "input",
+          "dataSource": "Form.worker.remarks",
+          "dataSourceTypeHint": "text",
+          "left": 480,
+          "top": 404,
+          "width": 240,
+          "height": 64,
+          "multiline": "yes",
+          "wordwrap": "normal"
+        },
+        "lblEntries": {
+          "type": "text",
+          "text": "現場（入場）",
+          "left": 20,
+          "top": 760,
+          "width": 200,
+          "height": 22
+        },
+        "entryCount": {
+          "type": "input",
+          "dataSource": "Form.entryCount",
+          "dataSourceTypeHint": "text",
+          "left": 620,
+          "top": 760,
+          "width": 80,
+          "height": 24,
+          "enterable": false,
+          "borderStyle": "none",
+          "hideFocusRing": true,
+          "textAlign": "right",
+          "multiline": "no"
+        },
+        "entryList": {
+          "type": "listbox",
+          "left": 20,
+          "top": 786,
+          "width": 680,
+          "height": 120,
+          "resizingMode": "legacy",
+          "currentItemSource": "Form.selectedEntry",
+          "events": [
+            "onDoubleClick"
+          ],
+          "method": "ObjectMethods/entryList.4dm",
+          "columns": [
+            {
+              "name": "colSite",
+              "dataSource": "This.siteName",
+              "width": 200,
+              "minWidth": 120,
+              "truncateMode": "none",
+              "header": {
+                "name": "h1",
+                "text": "現場名"
+              }
+            },
+            {
+              "name": "colOffice",
+              "dataSource": "This.officeName",
+              "width": 160,
+              "minWidth": 100,
+              "truncateMode": "none",
+              "header": {
+                "name": "h2",
+                "text": "事業所の名称"
+              }
+            },
+            {
+              "name": "colEntry",
+              "dataSource": "This.entryDate",
+              "width": 110,
+              "minWidth": 90,
+              "truncateMode": "none",
+              "header": {
+                "name": "h3",
+                "text": "入場年月日"
+              }
+            },
+            {
+              "name": "colTraining",
+              "dataSource": "This.trainingDate",
+              "width": 130,
+              "minWidth": 110,
+              "truncateMode": "none",
+              "header": {
+                "name": "h4",
+                "text": "受入教育実施年月日"
+              }
+            }
+          ],
+          "dataSource": "Form.entries",
+          "listboxType": "collection"
+        },
+        "btnSave": {
+          "type": "button",
+          "text": "保存",
+          "left": 20,
+          "top": 918,
+          "width": 80,
+          "height": 32,
+          "method": "ObjectMethods/btnSave.4dm",
+          "events": [
+            "onClick"
+          ]
+        },
+        "btnClose": {
+          "type": "button",
+          "text": "閉じる",
+          "left": 620,
+          "top": 918,
+          "width": 80,
+          "height": 32,
+          "action": "cancel"
+        }
+      }
+    }
+  ],
+  "colorScheme": "light",
+  "menuBar": "Menu Bar #1"
+}

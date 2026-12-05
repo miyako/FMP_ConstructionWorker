@@ -1,0 +1,604 @@
+{
+  "$4d": {
+    "version": "1",
+    "kind": "form"
+  },
+  "windowSizingX": "variable",
+  "windowSizingY": "fixed",
+  "windowMinWidth": 800,
+  "windowMinHeight": 0,
+  "windowMaxWidth": 32767,
+  "windowMaxHeight": 32767,
+  "rightMargin": 0,
+  "bottomMargin": 20,
+  "events": [
+    "onLoad"
+  ],
+  "windowTitle": "作業員名簿",
+  "destination": "detailScreen",
+  "method": "method.4dm",
+  "pages": [
+    {
+      "objects": {}
+    },
+    {
+      "objects": {
+        "headerRect": {
+          "type": "rectangle",
+          "left": 0,
+          "top": 0,
+          "width": 2400,
+          "height": 150,
+          "fill": "#F5F1E8",
+          "stroke": "#999999"
+        },
+        "title": {
+          "type": "text",
+          "text": "作業員名簿",
+          "left": 20,
+          "top": 10,
+          "width": 300,
+          "height": 30,
+          "fontSize": 20,
+          "fontWeight": "bold"
+        },
+        "created": {
+          "type": "input",
+          "dataSource": "Form.createdText",
+          "dataSourceTypeHint": "text",
+          "left": 20,
+          "top": 44,
+          "width": 300,
+          "height": 20,
+          "enterable": false,
+          "borderStyle": "none",
+          "hideFocusRing": true,
+          "multiline": "no"
+        },
+        "consent": {
+          "type": "text",
+          "text": "本書面に記載した内容は、作業員名簿として安全衛生管理や労働災害発生時の緊急連絡対応のために元請業者に提示することについて、記載者本人は同意しています。",
+          "left": 20,
+          "top": 66,
+          "width": 1100,
+          "height": 40
+        },
+        "hLbl0": {
+          "type": "text",
+          "text": "事業所の名称:",
+          "left": 20,
+          "top": 12,
+          "width": 120,
+          "height": 20
+        },
+        "h0": {
+          "type": "input",
+          "dataSource": "Form.headerOfficeName",
+          "dataSourceTypeHint": "text",
+          "left": 142,
+          "top": 10,
+          "width": 300,
+          "height": 24,
+          "enterable": false,
+          "borderStyle": "none",
+          "hideFocusRing": true,
+          "multiline": "no"
+        },
+        "hLbl1": {
+          "type": "text",
+          "text": "所長名:",
+          "left": 20,
+          "top": 44,
+          "width": 120,
+          "height": 20
+        },
+        "h1": {
+          "type": "input",
+          "dataSource": "Form.headerChiefName",
+          "dataSourceTypeHint": "text",
+          "left": 142,
+          "top": 42,
+          "width": 300,
+          "height": 24,
+          "enterable": false,
+          "borderStyle": "none",
+          "hideFocusRing": true,
+          "multiline": "no"
+        },
+        "hLbl2": {
+          "type": "text",
+          "text": "現場名:",
+          "left": 20,
+          "top": 76,
+          "width": 120,
+          "height": 20
+        },
+        "h2": {
+          "type": "input",
+          "dataSource": "Form.headerSiteName",
+          "dataSourceTypeHint": "text",
+          "left": 142,
+          "top": 74,
+          "width": 300,
+          "height": 24,
+          "enterable": false,
+          "borderStyle": "none",
+          "hideFocusRing": true,
+          "multiline": "no"
+        },
+        "hLbl3": {
+          "type": "text",
+          "text": "一次会社名:",
+          "left": 20,
+          "top": 108,
+          "width": 120,
+          "height": 20
+        },
+        "h3": {
+          "type": "input",
+          "dataSource": "Form.headerPrimaryCompany",
+          "dataSourceTypeHint": "text",
+          "left": 142,
+          "top": 106,
+          "width": 300,
+          "height": 24,
+          "enterable": false,
+          "borderStyle": "none",
+          "hideFocusRing": true,
+          "multiline": "no"
+        },
+        "hLbl4": {
+          "type": "text",
+          "text": "一次代表者名:",
+          "left": 580,
+          "top": 12,
+          "width": 120,
+          "height": 20
+        },
+        "h4": {
+          "type": "input",
+          "dataSource": "Form.headerPrimaryRep",
+          "dataSourceTypeHint": "text",
+          "left": 702,
+          "top": 10,
+          "width": 300,
+          "height": 24,
+          "enterable": false,
+          "borderStyle": "none",
+          "hideFocusRing": true,
+          "multiline": "no"
+        },
+        "hLbl5": {
+          "type": "text",
+          "text": "N次会社名:",
+          "left": 580,
+          "top": 44,
+          "width": 120,
+          "height": 20
+        },
+        "h5": {
+          "type": "input",
+          "dataSource": "Form.headerNthCompany",
+          "dataSourceTypeHint": "text",
+          "left": 702,
+          "top": 42,
+          "width": 300,
+          "height": 24,
+          "enterable": false,
+          "borderStyle": "none",
+          "hideFocusRing": true,
+          "multiline": "no"
+        },
+        "hLbl6": {
+          "type": "text",
+          "text": "N次代表者名:",
+          "left": 580,
+          "top": 76,
+          "width": 120,
+          "height": 20
+        },
+        "h6": {
+          "type": "input",
+          "dataSource": "Form.headerNthRep",
+          "dataSourceTypeHint": "text",
+          "left": 702,
+          "top": 74,
+          "width": 300,
+          "height": 24,
+          "enterable": false,
+          "borderStyle": "none",
+          "hideFocusRing": true,
+          "multiline": "no"
+        },
+        "cLbl0": {
+          "type": "text",
+          "text": "自社名:",
+          "left": 20,
+          "top": 140,
+          "width": 120,
+          "height": 20
+        },
+        "c0": {
+          "type": "input",
+          "dataSource": "Form.headerCompanyName",
+          "dataSourceTypeHint": "text",
+          "left": 142,
+          "top": 138,
+          "width": 300,
+          "height": 24,
+          "enterable": false,
+          "borderStyle": "none",
+          "hideFocusRing": true,
+          "multiline": "no"
+        },
+        "cLbl1": {
+          "type": "text",
+          "text": "自社代表者名:",
+          "left": 20,
+          "top": 172,
+          "width": 120,
+          "height": 20
+        },
+        "c1": {
+          "type": "input",
+          "dataSource": "Form.headerRepresentativeName",
+          "dataSourceTypeHint": "text",
+          "left": 142,
+          "top": 170,
+          "width": 300,
+          "height": 24,
+          "enterable": false,
+          "borderStyle": "none",
+          "hideFocusRing": true,
+          "multiline": "no"
+        },
+        "countLabel": {
+          "type": "input",
+          "dataSource": "Form.rowCount",
+          "dataSourceTypeHint": "text",
+          "left": 2280,
+          "top": 10,
+          "width": 100,
+          "height": 24,
+          "enterable": false,
+          "borderStyle": "none",
+          "hideFocusRing": true,
+          "textAlign": "right",
+          "multiline": "no"
+        },
+        "rosterList": {
+          "type": "listbox",
+          "left": 0,
+          "top": 160,
+          "width": 2400,
+          "height": 560,
+          "resizingMode": "legacy",
+          "columns": [
+            {
+              "name": "colNo",
+              "dataSource": "This.no",
+              "width": 40,
+              "minWidth": 30,
+              "truncateMode": "withEllipsis",
+              "header": {
+                "name": "colNoH",
+                "text": "番号"
+              }
+            },
+            {
+              "name": "colName",
+              "dataSource": "This.name",
+              "width": 110,
+              "minWidth": 80,
+              "truncateMode": "withEllipsis",
+              "header": {
+                "name": "colNameH",
+                "text": "氏名"
+              }
+            },
+            {
+              "name": "colKana",
+              "dataSource": "This.nameKana",
+              "width": 110,
+              "minWidth": 80,
+              "truncateMode": "withEllipsis",
+              "header": {
+                "name": "colKanaH",
+                "text": "ふりがな"
+              }
+            },
+            {
+              "name": "colOcc",
+              "dataSource": "This.occupation",
+              "width": 90,
+              "minWidth": 60,
+              "truncateMode": "withEllipsis",
+              "header": {
+                "name": "colOccH",
+                "text": "職種"
+              }
+            },
+            {
+              "name": "colBirth",
+              "dataSource": "This.birthDate",
+              "width": 100,
+              "minWidth": 70,
+              "truncateMode": "withEllipsis",
+              "header": {
+                "name": "colBirthH",
+                "text": "生年月日"
+              }
+            },
+            {
+              "name": "colAge",
+              "dataSource": "This.age",
+              "width": 60,
+              "minWidth": 30,
+              "truncateMode": "withEllipsis",
+              "header": {
+                "name": "colAgeH",
+                "text": "年齢"
+              }
+            },
+            {
+              "name": "colExp",
+              "dataSource": "This.experienceYears",
+              "width": 70,
+              "minWidth": 40,
+              "truncateMode": "withEllipsis",
+              "header": {
+                "name": "colExpH",
+                "text": "経験年数"
+              }
+            },
+            {
+              "name": "colAddr",
+              "dataSource": "This.address",
+              "width": 220,
+              "minWidth": 190,
+              "truncateMode": "withEllipsis",
+              "header": {
+                "name": "colAddrH",
+                "text": "現住所"
+              }
+            },
+            {
+              "name": "colAddrTel",
+              "dataSource": "This.addressTel",
+              "width": 110,
+              "minWidth": 80,
+              "truncateMode": "withEllipsis",
+              "header": {
+                "name": "colAddrTelH",
+                "text": "現住所TEL"
+              }
+            },
+            {
+              "name": "colFam",
+              "dataSource": "This.familyContact",
+              "width": 180,
+              "minWidth": 150,
+              "truncateMode": "withEllipsis",
+              "header": {
+                "name": "colFamH",
+                "text": "家族連絡先"
+              }
+            },
+            {
+              "name": "colFamTel",
+              "dataSource": "This.familyTel",
+              "width": 110,
+              "minWidth": 80,
+              "truncateMode": "withEllipsis",
+              "header": {
+                "name": "colFamTelH",
+                "text": "家族連絡先TEL"
+              }
+            },
+            {
+              "name": "colCheckup",
+              "dataSource": "This.lastCheckupDate",
+              "width": 100,
+              "minWidth": 70,
+              "truncateMode": "withEllipsis",
+              "header": {
+                "name": "colCheckupH",
+                "text": "最近の健康診断日"
+              }
+            },
+            {
+              "name": "colBp",
+              "dataSource": "This.bpText",
+              "width": 80,
+              "minWidth": 50,
+              "truncateMode": "withEllipsis",
+              "header": {
+                "name": "colBpH",
+                "text": "血圧"
+              }
+            },
+            {
+              "name": "colBlood",
+              "dataSource": "This.bloodType",
+              "width": 50,
+              "minWidth": 30,
+              "truncateMode": "withEllipsis",
+              "header": {
+                "name": "colBloodH",
+                "text": "血液型"
+              }
+            },
+            {
+              "name": "colSpecial",
+              "dataSource": "This.specialCheckupDate",
+              "width": 100,
+              "minWidth": 70,
+              "truncateMode": "withEllipsis",
+              "header": {
+                "name": "colSpecialH",
+                "text": "特殊健康診断日"
+              }
+            },
+            {
+              "name": "colSpecialType",
+              "dataSource": "This.specialCheckupType",
+              "width": 110,
+              "minWidth": 80,
+              "truncateMode": "withEllipsis",
+              "header": {
+                "name": "colSpecialTypeH",
+                "text": "特殊健康診断種類"
+              }
+            },
+            {
+              "name": "colHire",
+              "dataSource": "This.hireDate",
+              "width": 100,
+              "minWidth": 70,
+              "truncateMode": "withEllipsis",
+              "header": {
+                "name": "colHireH",
+                "text": "雇入年月日"
+              }
+            },
+            {
+              "name": "colEmpIns",
+              "dataSource": "This.employmentInsurance",
+              "width": 90,
+              "minWidth": 60,
+              "truncateMode": "withEllipsis",
+              "header": {
+                "name": "colEmpInsH",
+                "text": "雇用保険"
+              }
+            },
+            {
+              "name": "colPen",
+              "dataSource": "This.pensionInsurance",
+              "width": 90,
+              "minWidth": 60,
+              "truncateMode": "withEllipsis",
+              "header": {
+                "name": "colPenH",
+                "text": "年金保険"
+              }
+            },
+            {
+              "name": "colHealth",
+              "dataSource": "This.healthInsurance",
+              "width": 110,
+              "minWidth": 80,
+              "truncateMode": "withEllipsis",
+              "header": {
+                "name": "colHealthH",
+                "text": "健康保険"
+              }
+            },
+            {
+              "name": "colTraining",
+              "dataSource": "This.trainingDate",
+              "width": 110,
+              "minWidth": 80,
+              "truncateMode": "withEllipsis",
+              "header": {
+                "name": "colTrainingH",
+                "text": "受入教育実施年月日"
+              }
+            },
+            {
+              "name": "colEntry",
+              "dataSource": "This.entryDate",
+              "width": 100,
+              "minWidth": 70,
+              "truncateMode": "withEllipsis",
+              "header": {
+                "name": "colEntryH",
+                "text": "入場年月日"
+              }
+            },
+            {
+              "name": "colForeman",
+              "dataSource": "This.foremanEducation",
+              "width": 120,
+              "minWidth": 90,
+              "truncateMode": "withEllipsis",
+              "header": {
+                "name": "colForemanH",
+                "text": "雇入職長特別教育"
+              }
+            },
+            {
+              "name": "colSkill",
+              "dataSource": "This.skillTraining",
+              "width": 120,
+              "minWidth": 90,
+              "truncateMode": "withEllipsis",
+              "header": {
+                "name": "colSkillH",
+                "text": "技能講習"
+              }
+            },
+            {
+              "name": "colLicense",
+              "dataSource": "This.license",
+              "width": 120,
+              "minWidth": 90,
+              "truncateMode": "withEllipsis",
+              "header": {
+                "name": "colLicenseH",
+                "text": "免許"
+              }
+            },
+            {
+              "name": "colKentai",
+              "dataSource": "This.kentaiBook",
+              "width": 60,
+              "minWidth": 30,
+              "truncateMode": "withEllipsis",
+              "header": {
+                "name": "colKentaiH",
+                "text": "建退共手帳"
+              }
+            },
+            {
+              "name": "colInsNo",
+              "dataSource": "This.employmentInsuranceNumber",
+              "width": 90,
+              "minWidth": 60,
+              "truncateMode": "withEllipsis",
+              "header": {
+                "name": "colInsNoH",
+                "text": "雇用保険被保険者番号"
+              }
+            }
+          ],
+          "dataSource": "Form.rows",
+          "listboxType": "collection"
+        },
+        "btnPrint": {
+          "type": "button",
+          "text": "印刷…",
+          "left": 2240,
+          "top": 730,
+          "width": 80,
+          "height": 32,
+          "method": "ObjectMethods/btnPrint.4dm",
+          "events": [
+            "onClick"
+          ]
+        },
+        "btnClose": {
+          "type": "button",
+          "text": "閉じる",
+          "left": 2320,
+          "top": 730,
+          "width": 80,
+          "height": 32,
+          "action": "cancel"
+        }
+      }
+    }
+  ],
+  "colorScheme": "light",
+  "menuBar": "Menu Bar #1"
+}

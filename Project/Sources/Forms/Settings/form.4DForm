@@ -1,0 +1,134 @@
+{
+  "$4d": {
+    "version": "1",
+    "kind": "form"
+  },
+  "windowSizingX": "fixed",
+  "windowSizingY": "fixed",
+  "windowMinWidth": 0,
+  "windowMinHeight": 0,
+  "windowMaxWidth": 32767,
+  "windowMaxHeight": 32767,
+  "rightMargin": 0,
+  "bottomMargin": 20,
+  "events": [
+    "onLoad"
+  ],
+  "windowTitle": "自社設定",
+  "destination": "detailScreen",
+  "method": "method.4dm",
+  "pages": [
+    {
+      "objects": {}
+    },
+    {
+      "objects": {
+        "headerRect": {
+          "type": "rectangle",
+          "left": 0,
+          "top": 0,
+          "width": 480,
+          "height": 56,
+          "fill": "#2C3E50",
+          "stroke": "#2C3E50"
+        },
+        "headerTitle": {
+          "type": "text",
+          "text": "自社設定",
+          "left": 20,
+          "top": 14,
+          "width": 200,
+          "height": 28,
+          "fontSize": 20,
+          "fontWeight": "bold",
+          "stroke": "#FFFFFF"
+        },
+        "lbl0": {
+          "type": "text",
+          "text": "システムタイトル",
+          "left": 20,
+          "top": 82,
+          "width": 140,
+          "height": 22
+        },
+        "in0": {
+          "type": "input",
+          "dataSource": "Form.settings.systemTitle",
+          "dataSourceTypeHint": "text",
+          "left": 180,
+          "top": 80,
+          "width": 280,
+          "height": 26,
+          "multiline": "no"
+        },
+        "lbl1": {
+          "type": "text",
+          "text": "自社名",
+          "left": 20,
+          "top": 120,
+          "width": 140,
+          "height": 22
+        },
+        "in1": {
+          "type": "input",
+          "dataSource": "Form.settings.companyName",
+          "dataSourceTypeHint": "text",
+          "left": 180,
+          "top": 118,
+          "width": 280,
+          "height": 26,
+          "multiline": "no"
+        },
+        "lbl2": {
+          "type": "text",
+          "text": "自社代表者名",
+          "left": 20,
+          "top": 158,
+          "width": 140,
+          "height": 22
+        },
+        "in2": {
+          "type": "input",
+          "dataSource": "Form.settings.representativeName",
+          "dataSourceTypeHint": "text",
+          "left": 180,
+          "top": 156,
+          "width": 280,
+          "height": 26,
+          "multiline": "no"
+        },
+        "note": {
+          "type": "text",
+          "text": "名簿ヘッダの「自社名利用」チェックが入った現場では、この自社名・代表者名が印字されます。",
+          "left": 20,
+          "top": 202,
+          "width": 440,
+          "height": 40
+        },
+        "btnSave": {
+          "type": "button",
+          "text": "保存",
+          "left": 20,
+          "top": 250,
+          "width": 80,
+          "height": 32,
+          "method": "ObjectMethods/btnSave.4dm",
+          "events": [
+            "onClick"
+          ]
+        },
+        "btnClose": {
+          "type": "button",
+          "text": "閉じる",
+          "left": 380,
+          "top": 250,
+          "width": 80,
+          "height": 32,
+          "action": "cancel"
+        }
+      }
+    }
+  ],
+  "colorScheme": "light",
+  "menuBar": "Menu Bar #1"
+}
