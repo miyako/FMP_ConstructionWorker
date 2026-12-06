@@ -142,7 +142,9 @@
             }
           ],
           "dataSource": "Form.sites",
-          "listboxType": "collection"
+          "listboxType": "collection",
+          "class": "uiList",
+          "alternateFill": "automaticAlternate"
         },
         "btnAdd": {
           "type": "button",
@@ -183,6 +185,5 @@
       }
     }
   ],
-  "colorScheme": "light",
   "menuBar": "Menu Bar #1"
 }

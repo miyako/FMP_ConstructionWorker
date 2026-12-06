@@ -31,6 +31,12 @@ fall back to the company-wide 自社設定 when the site opts in.
 | `Settings` | 自社設定 | system title / company name / representative |
 | `About` | About | about box |
 
+Dark mode: the UI follows the OS appearance via
+`Project/Sources/styleSheets.css` (`prefers-color-scheme` media queries,
+classes `pageBg` / `uiText` / `uiInput` / `uiReadout` / `uiList`). The brand
+header band and the Roster print document stay light in both modes — the
+roster is meant to be printed.
+
 ## Running
 
 Open `Project/FMP_ConstructionWorker.4DProject` with 4D 21.2

@@ -66,7 +66,8 @@
           "top": 74,
           "width": 124,
           "height": 22,
-          "fontSize": 12
+          "fontSize": 12,
+          "class": "uiText"
         },
         "LIn0": {
           "type": "input",
@@ -76,7 +77,8 @@
           "top": 72,
           "width": 216,
           "height": 26,
-          "multiline": "no"
+          "multiline": "no",
+          "class": "uiInput"
         },
         "LLbl1": {
           "type": "text",
@@ -85,7 +87,8 @@
           "top": 104,
           "width": 124,
           "height": 22,
-          "fontSize": 12
+          "fontSize": 12,
+          "class": "uiText"
         },
         "LIn1": {
           "type": "input",
@@ -95,7 +98,8 @@
           "top": 102,
           "width": 216,
           "height": 26,
-          "multiline": "no"
+          "multiline": "no",
+          "class": "uiInput"
         },
         "LLbl2": {
           "type": "text",
@@ -104,7 +108,8 @@
           "top": 134,
           "width": 124,
           "height": 22,
-          "fontSize": 12
+          "fontSize": 12,
+          "class": "uiText"
         },
         "LIn2": {
           "type": "input",
@@ -114,7 +119,8 @@
           "top": 132,
           "width": 216,
           "height": 26,
-          "multiline": "no"
+          "multiline": "no",
+          "class": "uiInput"
         },
         "LLbl3": {
           "type": "text",
@@ -123,7 +129,8 @@
           "top": 164,
           "width": 124,
           "height": 22,
-          "fontSize": 12
+          "fontSize": 12,
+          "class": "uiText"
         },
         "LIn3": {
           "type": "input",
@@ -134,7 +141,8 @@
           "width": 216,
           "height": 26,
           "dateFormat": "systemShort",
-          "multiline": "no"
+          "multiline": "no",
+          "class": "uiInput"
         },
         "LLbl4": {
           "type": "text",
@@ -143,7 +151,8 @@
           "top": 194,
           "width": 124,
           "height": 22,
-          "fontSize": 12
+          "fontSize": 12,
+          "class": "uiText"
         },
         "LIn4": {
           "type": "input",
@@ -153,7 +162,8 @@
           "top": 192,
           "width": 216,
           "height": 26,
-          "multiline": "no"
+          "multiline": "no",
+          "class": "uiInput"
         },
         "LLbl5": {
           "type": "text",
@@ -162,7 +172,8 @@
           "top": 224,
           "width": 124,
           "height": 22,
-          "fontSize": 12
+          "fontSize": 12,
+          "class": "uiText"
         },
         "LIn5": {
           "type": "input",
@@ -173,7 +184,8 @@
           "width": 216,
           "height": 26,
           "dateFormat": "systemShort",
-          "multiline": "no"
+          "multiline": "no",
+          "class": "uiInput"
         },
         "LLbl6": {
           "type": "text",
@@ -182,7 +194,8 @@
           "top": 254,
           "width": 124,
           "height": 22,
-          "fontSize": 12
+          "fontSize": 12,
+          "class": "uiText"
         },
         "LIn6": {
           "type": "input",
@@ -192,7 +205,8 @@
           "top": 252,
           "width": 216,
           "height": 26,
-          "multiline": "no"
+          "multiline": "no",
+          "class": "uiInput"
         },
         "LLbl7": {
           "type": "text",
@@ -201,7 +215,8 @@
           "top": 284,
           "width": 124,
           "height": 22,
-          "fontSize": 12
+          "fontSize": 12,
+          "class": "uiText"
         },
         "LIn7": {
           "type": "input",
@@ -211,7 +226,8 @@
           "top": 282,
           "width": 216,
           "height": 26,
-          "multiline": "no"
+          "multiline": "no",
+          "class": "uiInput"
         },
         "LLbl8": {
           "type": "text",
@@ -220,7 +236,8 @@
           "top": 314,
           "width": 124,
           "height": 22,
-          "fontSize": 12
+          "fontSize": 12,
+          "class": "uiText"
         },
         "LIn8": {
           "type": "input",
@@ -230,7 +247,8 @@
           "top": 312,
           "width": 216,
           "height": 26,
-          "multiline": "no"
+          "multiline": "no",
+          "class": "uiInput"
         },
         "LLbl9": {
           "type": "text",
@@ -239,7 +257,8 @@
           "top": 344,
           "width": 124,
           "height": 22,
-          "fontSize": 12
+          "fontSize": 12,
+          "class": "uiText"
         },
         "LIn9": {
           "type": "input",
@@ -249,7 +268,8 @@
           "top": 342,
           "width": 216,
           "height": 26,
-          "multiline": "no"
+          "multiline": "no",
+          "class": "uiInput"
         },
         "LLbl10": {
           "type": "text",
@@ -258,7 +278,8 @@
           "top": 374,
           "width": 124,
           "height": 22,
-          "fontSize": 12
+          "fontSize": 12,
+          "class": "uiText"
         },
         "LIn10": {
           "type": "input",
@@ -268,7 +289,8 @@
           "top": 372,
           "width": 216,
           "height": 26,
-          "multiline": "no"
+          "multiline": "no",
+          "class": "uiInput"
         },
         "LLbl11": {
           "type": "text",
@@ -277,7 +299,8 @@
           "top": 404,
           "width": 124,
           "height": 22,
-          "fontSize": 12
+          "fontSize": 12,
+          "class": "uiText"
         },
         "LIn11": {
           "type": "input",
@@ -288,7 +311,8 @@
           "width": 216,
           "height": 26,
           "dateFormat": "systemShort",
-          "multiline": "no"
+          "multiline": "no",
+          "class": "uiInput"
         },
         "LLbl12": {
           "type": "text",
@@ -297,7 +321,8 @@
           "top": 368,
           "width": 124,
           "height": 22,
-          "fontSize": 12
+          "fontSize": 12,
+          "class": "uiText"
         },
         "LIn12": {
           "type": "input",
@@ -307,7 +332,8 @@
           "top": 366,
           "width": 212,
           "height": 26,
-          "multiline": "no"
+          "multiline": "no",
+          "class": "uiInput"
         },
         "LLbl13": {
           "type": "text",
@@ -316,7 +342,8 @@
           "top": 398,
           "width": 124,
           "height": 22,
-          "fontSize": 12
+          "fontSize": 12,
+          "class": "uiText"
         },
         "LIn13": {
           "type": "input",
@@ -326,7 +353,8 @@
           "top": 396,
           "width": 212,
           "height": 26,
-          "multiline": "no"
+          "multiline": "no",
+          "class": "uiInput"
         },
         "LLbl14": {
           "type": "text",
@@ -335,7 +363,8 @@
           "top": 428,
           "width": 124,
           "height": 22,
-          "fontSize": 12
+          "fontSize": 12,
+          "class": "uiText"
         },
         "LIn14": {
           "type": "input",
@@ -345,7 +374,8 @@
           "top": 426,
           "width": 212,
           "height": 26,
-          "multiline": "no"
+          "multiline": "no",
+          "class": "uiInput"
         },
         "LLbl15": {
           "type": "text",
@@ -354,7 +384,8 @@
           "top": 458,
           "width": 124,
           "height": 22,
-          "fontSize": 12
+          "fontSize": 12,
+          "class": "uiText"
         },
         "LIn15": {
           "type": "input",
@@ -365,7 +396,8 @@
           "width": 212,
           "height": 26,
           "dateFormat": "systemShort",
-          "multiline": "no"
+          "multiline": "no",
+          "class": "uiInput"
         },
         "LLbl16": {
           "type": "text",
@@ -374,7 +406,8 @@
           "top": 488,
           "width": 124,
           "height": 22,
-          "fontSize": 12
+          "fontSize": 12,
+          "class": "uiText"
         },
         "LIn16": {
           "type": "input",
@@ -384,7 +417,8 @@
           "top": 486,
           "width": 212,
           "height": 26,
-          "multiline": "no"
+          "multiline": "no",
+          "class": "uiInput"
         },
         "LLbl17": {
           "type": "text",
@@ -393,7 +427,8 @@
           "top": 518,
           "width": 124,
           "height": 22,
-          "fontSize": 12
+          "fontSize": 12,
+          "class": "uiText"
         },
         "LIn17": {
           "type": "input",
@@ -403,7 +438,8 @@
           "top": 516,
           "width": 212,
           "height": 26,
-          "multiline": "no"
+          "multiline": "no",
+          "class": "uiInput"
         },
         "LLbl18": {
           "type": "text",
@@ -412,7 +448,8 @@
           "top": 548,
           "width": 124,
           "height": 22,
-          "fontSize": 12
+          "fontSize": 12,
+          "class": "uiText"
         },
         "LIn18": {
           "type": "input",
@@ -422,7 +459,8 @@
           "top": 546,
           "width": 212,
           "height": 26,
-          "multiline": "no"
+          "multiline": "no",
+          "class": "uiInput"
         },
         "LLbl19": {
           "type": "text",
@@ -431,7 +469,8 @@
           "top": 578,
           "width": 124,
           "height": 22,
-          "fontSize": 12
+          "fontSize": 12,
+          "class": "uiText"
         },
         "LIn19": {
           "type": "input",
@@ -441,7 +480,8 @@
           "top": 576,
           "width": 212,
           "height": 26,
-          "multiline": "no"
+          "multiline": "no",
+          "class": "uiInput"
         },
         "RLbl0": {
           "type": "text",
@@ -450,7 +490,8 @@
           "top": 74,
           "width": 124,
           "height": 22,
-          "fontSize": 12
+          "fontSize": 12,
+          "class": "uiText"
         },
         "RIn0": {
           "type": "input",
@@ -460,7 +501,8 @@
           "top": 72,
           "width": 212,
           "height": 26,
-          "multiline": "no"
+          "multiline": "no",
+          "class": "uiInput"
         },
         "RLbl1": {
           "type": "text",
@@ -469,7 +511,8 @@
           "top": 104,
           "width": 124,
           "height": 22,
-          "fontSize": 12
+          "fontSize": 12,
+          "class": "uiText"
         },
         "RIn1": {
           "type": "input",
@@ -479,7 +522,8 @@
           "top": 102,
           "width": 212,
           "height": 26,
-          "multiline": "no"
+          "multiline": "no",
+          "class": "uiInput"
         },
         "RLbl2": {
           "type": "text",
@@ -488,7 +532,8 @@
           "top": 134,
           "width": 124,
           "height": 22,
-          "fontSize": 12
+          "fontSize": 12,
+          "class": "uiText"
         },
         "RIn2": {
           "type": "input",
@@ -499,7 +544,8 @@
           "width": 212,
           "height": 40,
           "multiline": "yes",
-          "wordwrap": "normal"
+          "wordwrap": "normal",
+          "class": "uiInput"
         },
         "RLbl3": {
           "type": "text",
@@ -508,7 +554,8 @@
           "top": 178,
           "width": 124,
           "height": 22,
-          "fontSize": 12
+          "fontSize": 12,
+          "class": "uiText"
         },
         "RIn3": {
           "type": "input",
@@ -519,7 +566,8 @@
           "width": 212,
           "height": 44,
           "multiline": "yes",
-          "wordwrap": "normal"
+          "wordwrap": "normal",
+          "class": "uiInput"
         },
         "RLbl4": {
           "type": "text",
@@ -528,7 +576,8 @@
           "top": 226,
           "width": 124,
           "height": 22,
-          "fontSize": 12
+          "fontSize": 12,
+          "class": "uiText"
         },
         "RIn4": {
           "type": "input",
@@ -539,7 +588,8 @@
           "width": 212,
           "height": 44,
           "multiline": "yes",
-          "wordwrap": "normal"
+          "wordwrap": "normal",
+          "class": "uiInput"
         },
         "RLbl5": {
           "type": "text",
@@ -548,7 +598,8 @@
           "top": 274,
           "width": 124,
           "height": 22,
-          "fontSize": 12
+          "fontSize": 12,
+          "class": "uiText"
         },
         "RIn5": {
           "type": "input",
@@ -559,7 +610,8 @@
           "width": 212,
           "height": 40,
           "multiline": "yes",
-          "wordwrap": "normal"
+          "wordwrap": "normal",
+          "class": "uiInput"
         },
         "RLbl6": {
           "type": "text",
@@ -568,7 +620,8 @@
           "top": 318,
           "width": 124,
           "height": 22,
-          "fontSize": 12
+          "fontSize": 12,
+          "class": "uiText"
         },
         "RIn6": {
           "type": "input",
@@ -579,7 +632,8 @@
           "width": 212,
           "height": 44,
           "multiline": "yes",
-          "wordwrap": "normal"
+          "wordwrap": "normal",
+          "class": "uiInput"
         },
         "lblEntries": {
           "type": "text",
@@ -587,7 +641,8 @@
           "left": 20,
           "top": 620,
           "width": 200,
-          "height": 22
+          "height": 22,
+          "class": "uiText"
         },
         "entryCount": {
           "type": "input",
@@ -601,7 +656,8 @@
           "borderStyle": "none",
           "hideFocusRing": true,
           "textAlign": "right",
-          "multiline": "no"
+          "multiline": "no",
+          "class": "uiReadout"
         },
         "entryList": {
           "type": "listbox",
@@ -662,7 +718,9 @@
             }
           ],
           "dataSource": "Form.entries",
-          "listboxType": "collection"
+          "listboxType": "collection",
+          "class": "uiList",
+          "alternateFill": "automaticAlternate"
         },
         "btnSave": {
           "type": "button",
@@ -688,6 +746,5 @@
       }
     }
   ],
-  "colorScheme": "light",
   "menuBar": "Menu Bar #1"
 }

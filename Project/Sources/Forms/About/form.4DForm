@@ -29,8 +29,7 @@
           "top": 0,
           "width": 480,
           "height": 272,
-          "fill": "#FFFFFF",
-          "stroke": "#FFFFFF"
+          "class": "pageBg"
         },
         "aboutTitle": {
           "type": "text",
@@ -40,7 +39,8 @@
           "width": 400,
           "height": 32,
           "fontSize": 24,
-          "fontWeight": "bold"
+          "fontWeight": "bold",
+          "class": "uiText"
         },
         "aboutText": {
           "type": "text",
@@ -48,7 +48,8 @@
           "left": 20,
           "top": 68,
           "width": 440,
-          "height": 120
+          "height": 120,
+          "class": "uiText"
         },
         "btnClose": {
           "type": "button",
@@ -62,6 +63,5 @@
       }
     }
   ],
-  "colorScheme": "light",
   "menuBar": "Menu Bar #1"
 }

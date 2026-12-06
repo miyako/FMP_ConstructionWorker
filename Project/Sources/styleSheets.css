@@ -1,0 +1,26 @@
+/* FMP_ConstructionWorker — light/dark chrome.
+ * Colours that must follow the OS appearance live here; structural values
+ * (type, method, events, sizing, borders that change geometry) stay in the
+ * .4DForm JSON. Keep every custom colour in both media blocks.
+ * The brand header band (#2C3E50 + white title) is constant in both modes
+ * and stays in the form JSON. The Roster form is a print document and stays
+ * pinned to light ("colorScheme": "light").
+ */
+
+@media (prefers-color-scheme: light) {
+	.pageBg, rectangle.pageBg { fill: #FFFFFF; stroke: #FFFFFF; }
+
+	.uiText, text.uiText { stroke: #1A1A1A; }
+	.uiInput, input.uiInput { fill: #FFFFFF; stroke: #1A1A1A; }
+	.uiReadout, input.uiReadout { stroke: #6B7A8C; }
+	.uiList, listbox.uiList { fill: #FFFFFF; stroke: #C8CBD0; }
+}
+
+@media (prefers-color-scheme: dark) {
+	.pageBg, rectangle.pageBg { fill: #1E1E1E; stroke: #1E1E1E; }
+
+	.uiText, text.uiText { stroke: #E0E0E0; }
+	.uiInput, input.uiInput { fill: #2A2A2A; stroke: #E0E0E0; }
+	.uiReadout, input.uiReadout { stroke: #A0A0A0; }
+	.uiList, listbox.uiList { fill: #2A2A2A; stroke: #3A3A3A; }
+}
