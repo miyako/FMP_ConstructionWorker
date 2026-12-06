@@ -1,4 +1,4 @@
-// About — form method
+// About — static credit screen for the port.
 
 Case of 
 	: (FORM Event.code=On Load)

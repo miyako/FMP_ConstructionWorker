@@ -21,7 +21,9 @@ mkdir -p "$OUT"
 
 # A force-killed 4D leaves the project locked and the next launch comes up in
 # design mode with a modal dialog, which blocks the screenshot run forever.
-pkill -9 -f "MacOS/4D" 2>/dev/null
+# Kill by project path only -- "MacOS/4D" would match every 4D instance on a
+# shared desktop.
+pkill -9 -f "FMP_ConstructionWorker.4DProject" 2>/dev/null
 sleep 1
 
 for FORM in WorkerList SiteList WorkerDetail SiteDetail Roster Settings About; do

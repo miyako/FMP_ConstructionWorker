@@ -32,13 +32,13 @@ If ($site#Null)
 	Form.headerSiteName:=$site.siteName
 	Form.headerPrimaryCompany:=$site.primaryCompany
 	Form.headerPrimaryRep:=$site.primaryRep
-	If ($site.primaryUseOwn) & ($settings#Null)
+	If (($site.primaryUseOwn=True) & ($settings#Null))
 		Form.headerPrimaryCompany:=$settings.companyName
 		Form.headerPrimaryRep:=$settings.representativeName
 	End if 
 	Form.headerNthCompany:=$site.nthCompany
 	Form.headerNthRep:=$site.nthRep
-	If ($site.nthUseOwn) & ($settings#Null)
+	If (($site.nthUseOwn=True) & ($settings#Null))
 		Form.headerNthCompany:=$settings.companyName
 		Form.headerNthRep:=$settings.representativeName
 	End if 

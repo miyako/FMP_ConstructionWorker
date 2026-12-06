@@ -6,7 +6,7 @@
 
 #DECLARE($entry : Object) -> $date
 
-If ($entry.sameAsEntry)
+If ($entry.sameAsEntry=True)
 	$date:=$entry.entryDate
 Else 
 	$date:=$entry.trainingDate

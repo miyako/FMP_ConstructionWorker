@@ -1,4 +1,4 @@
-// 作業員名簿 — form method
+// Roster — the printable 作業員名簿 document (FileMaker roster layout).
 
 Case of 
 	: (FORM Event.code=On Load)

@@ -1,4 +1,4 @@
-// 自社設定 — form method
+// Settings — 自社設定 editor (FileMaker systemDefault).
 
 Case of 
 	: (FORM Event.code=On Load)

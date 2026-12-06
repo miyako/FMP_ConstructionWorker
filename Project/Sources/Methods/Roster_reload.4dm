@@ -17,47 +17,49 @@ $no:=0
 $rows:=New collection()
 For each ($e; ds.SiteEntries.all().orderBy("entryDate asc"))
 	$w:=$e.worker
-	$no+=1
-	If (($w.bpLow#"") & ($w.bpHigh#""))
-		$bp:=$w.bpLow+"～"+$w.bpHigh
-	Else 
-		$bp:=""
-	End if 
 	$s:=$e.site
-	$rows.push(New object(\
-		"no"; $no; \
-		"bpText"; $bp; \
-		"entryFmId"; $e.fmId; \
-		"siteFmId"; $s.fmId; \
-		"siteName"; $s.siteName; \
-		"officeName"; $s.officeName; \
-		"name"; $w.name; \
-		"nameKana"; $w.nameKana; \
-		"occupation"; $w.occupation; \
-		"birthDate"; $w.birthDate; \
-		"age"; String(AgeOf($w.birthDate))+" 歳"; \
-		"experienceYears"; $w.experienceYears; \
-		"address"; $w.address; \
-		"addressTel"; $w.addressTel; \
-		"familyContact"; $w.familyContact; \
-		"familyTel"; $w.familyTel; \
-		"lastCheckupDate"; $w.lastCheckupDate; \
-		"bpLow"; $w.bpLow; \
-		"bpHigh"; $w.bpHigh; \
-		"bloodType"; $w.bloodType; \
-		"specialCheckupDate"; $w.specialCheckupDate; \
-		"specialCheckupType"; $w.specialCheckupType; \
-		"hireDate"; $w.hireDate; \
-		"employmentInsurance"; $w.employmentInsurance; \
-		"pensionInsurance"; $w.pensionInsurance; \
-		"healthInsurance"; $w.healthInsurance; \
-		"trainingDate"; EffectiveTrainingDate($e); \
-		"entryDate"; $e.entryDate; \
-		"foremanEducation"; $w.foremanEducation; \
-		"skillTraining"; $w.skillTraining; \
-		"license"; $w.license; \
-		"kentaiBook"; $w.kentaiBook; \
-		"employmentInsuranceNumber"; $w.employmentInsuranceNumber))
+	If (($w#Null) & ($s#Null))
+		$no+=1
+		If (($w.bpLow>"") & ($w.bpHigh>""))
+			$bp:=$w.bpLow+"～"+$w.bpHigh
+		Else 
+			$bp:=""
+		End if 
+		$rows.push(New object(\
+			"no"; $no; \
+			"bpText"; $bp; \
+			"entryFmId"; $e.fmId; \
+			"siteFmId"; $s.fmId; \
+			"siteName"; $s.siteName; \
+			"officeName"; $s.officeName; \
+			"name"; $w.name; \
+			"nameKana"; $w.nameKana; \
+			"occupation"; $w.occupation; \
+			"birthDate"; $w.birthDate; \
+			"age"; String(AgeOf($w.birthDate))+" 歳"; \
+			"experienceYears"; $w.experienceYears; \
+			"address"; $w.address; \
+			"addressTel"; $w.addressTel; \
+			"familyContact"; $w.familyContact; \
+			"familyTel"; $w.familyTel; \
+			"lastCheckupDate"; $w.lastCheckupDate; \
+			"bpLow"; $w.bpLow; \
+			"bpHigh"; $w.bpHigh; \
+			"bloodType"; $w.bloodType; \
+			"specialCheckupDate"; $w.specialCheckupDate; \
+			"specialCheckupType"; $w.specialCheckupType; \
+			"hireDate"; $w.hireDate; \
+			"employmentInsurance"; $w.employmentInsurance; \
+			"pensionInsurance"; $w.pensionInsurance; \
+			"healthInsurance"; $w.healthInsurance; \
+			"trainingDate"; EffectiveTrainingDate($e); \
+			"entryDate"; $e.entryDate; \
+			"foremanEducation"; $w.foremanEducation; \
+			"skillTraining"; $w.skillTraining; \
+			"license"; $w.license; \
+			"kentaiBook"; $w.kentaiBook; \
+			"employmentInsuranceNumber"; $w.employmentInsuranceNumber))
+	End if 
 End for each 
 
 Form.rows:=$rows

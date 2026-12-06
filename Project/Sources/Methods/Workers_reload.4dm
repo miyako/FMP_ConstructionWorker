@@ -11,25 +11,43 @@ var $w : Object
 var $entries : Collection
 var $e : Object
 var $siteNames : Text
+var $hay : Text
+var $siteName : Text
 
 If ($filter=Null)
 	$filter:=""
 End if 
 
 For each ($w; ds.Workers.all().orderBy("nameKana asc; name asc"))
-	If ($filter="") | ((Position($filter; $w.name)>0) | (Position($filter; $w.nameKana)>0) | (Position($filter; $w.occupation)>0))
+	$hay:=""
+	If ($w.name#Null)
+		$hay+=$w.name
+	End if 
+	If ($w.nameKana#Null)
+		$hay+=$w.nameKana
+	End if 
+	If ($w.occupation#Null)
+		$hay+=$w.occupation
+	End if 
+	If ($filter="") | (Position($filter; $hay)>0)
 		$entries:=New collection()
 		$siteNames:=""
 		For each ($e; $w.entries.orderBy("entryDate asc"))
+			$siteName:=""
+			If ($e.site#Null)
+				If ($e.site.siteName#Null)
+					$siteName:=$e.site.siteName
+				End if 
+			End if 
 			$entries.push(New object(\
 				"fmId"; $e.fmId; \
-				"siteName"; $e.site.siteName; \
+				"siteName"; $siteName; \
 				"entryDate"; $e.entryDate; \
 				"trainingDate"; EffectiveTrainingDate($e)))
 			If ($siteNames#"")
 				$siteNames+="、"
 			End if 
-			$siteNames+=$e.site.siteName
+			$siteNames+=$siteName
 		End for each 
 		$workers.push(New object(\
 			"fmId"; $w.fmId; \

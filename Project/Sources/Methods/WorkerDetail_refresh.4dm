@@ -6,19 +6,23 @@ var $e : Object
 var $entries : Collection
 var $site : Object
 
-$entries:=New collection()
-For each ($e; Form.worker.entries.orderBy("entryDate asc"))
-	$site:=$e.site
-	$entries.push(New object(\
-		"fmId"; $e.fmId; \
-		"siteFmId"; $site.fmId; \
-		"siteName"; $site.siteName; \
-		"officeName"; $site.officeName; \
-		"entryDate"; $e.entryDate; \
-		"trainingDate"; EffectiveTrainingDate($e)))
-End for each 
+If (Form.worker#Null)
+	$entries:=New collection()
+	For each ($e; Form.worker.entries.orderBy("entryDate asc"))
+		$site:=$e.site
+		If ($site#Null)
+			$entries.push(New object(\
+				"fmId"; $e.fmId; \
+				"siteFmId"; $site.fmId; \
+				"siteName"; $site.siteName; \
+				"officeName"; $site.officeName; \
+				"entryDate"; $e.entryDate; \
+				"trainingDate"; EffectiveTrainingDate($e)))
+		End if 
+	End for each 
 
-Form.entries:=$entries
-Form.ageText:=String(AgeOf(Form.worker.birthDate))+" 歳"
-Form.entryCount:=String($entries.length)+" 現場"
-Form.selectedEntry:=Null
+	Form.entries:=$entries
+	Form.ageText:=String(AgeOf(Form.worker.birthDate))+" 歳"
+	Form.entryCount:=String($entries.length)+" 現場"
+	Form.selectedEntry:=Null
+End if 

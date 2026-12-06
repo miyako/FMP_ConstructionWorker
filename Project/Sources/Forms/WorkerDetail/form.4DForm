@@ -64,395 +64,440 @@
           "text": "氏名",
           "left": 20,
           "top": 74,
-          "width": 96,
-          "height": 22
+          "width": 124,
+          "height": 22,
+          "fontSize": 12
         },
         "LIn0": {
           "type": "input",
           "dataSource": "Form.worker.name",
           "dataSourceTypeHint": "text",
-          "left": 120,
+          "left": 148,
           "top": 72,
-          "width": 240,
-          "height": 26
+          "width": 216,
+          "height": 26,
+          "multiline": "no"
         },
         "LLbl1": {
           "type": "text",
           "text": "ふりがな",
           "left": 20,
-          "top": 108,
-          "width": 96,
-          "height": 22
+          "top": 104,
+          "width": 124,
+          "height": 22,
+          "fontSize": 12
         },
         "LIn1": {
           "type": "input",
           "dataSource": "Form.worker.nameKana",
           "dataSourceTypeHint": "text",
-          "left": 120,
-          "top": 106,
-          "width": 240,
-          "height": 26
+          "left": 148,
+          "top": 102,
+          "width": 216,
+          "height": 26,
+          "multiline": "no"
         },
         "LLbl2": {
           "type": "text",
           "text": "職種",
           "left": 20,
-          "top": 142,
-          "width": 96,
-          "height": 22
+          "top": 134,
+          "width": 124,
+          "height": 22,
+          "fontSize": 12
         },
         "LIn2": {
           "type": "input",
           "dataSource": "Form.worker.occupation",
           "dataSourceTypeHint": "text",
-          "left": 120,
-          "top": 140,
-          "width": 240,
-          "height": 26
+          "left": 148,
+          "top": 132,
+          "width": 216,
+          "height": 26,
+          "multiline": "no"
         },
         "LLbl3": {
           "type": "text",
           "text": "生年月日",
           "left": 20,
-          "top": 176,
-          "width": 96,
-          "height": 22
+          "top": 164,
+          "width": 124,
+          "height": 22,
+          "fontSize": 12
         },
         "LIn3": {
           "type": "input",
           "dataSource": "Form.worker.birthDate",
           "dataSourceTypeHint": "date",
-          "left": 120,
-          "top": 174,
-          "width": 240,
+          "left": 148,
+          "top": 162,
+          "width": 216,
           "height": 26,
-          "dateFormat": "systemShort"
+          "dateFormat": "systemShort",
+          "multiline": "no"
         },
         "LLbl4": {
           "type": "text",
           "text": "経験年数",
           "left": 20,
-          "top": 210,
-          "width": 96,
-          "height": 22
+          "top": 194,
+          "width": 124,
+          "height": 22,
+          "fontSize": 12
         },
         "LIn4": {
           "type": "input",
           "dataSource": "Form.worker.experienceYears",
           "dataSourceTypeHint": "text",
-          "left": 120,
-          "top": 208,
-          "width": 240,
-          "height": 26
+          "left": 148,
+          "top": 192,
+          "width": 216,
+          "height": 26,
+          "multiline": "no"
         },
         "LLbl5": {
           "type": "text",
           "text": "雇入年月日",
           "left": 20,
-          "top": 244,
-          "width": 96,
-          "height": 22
+          "top": 224,
+          "width": 124,
+          "height": 22,
+          "fontSize": 12
         },
         "LIn5": {
           "type": "input",
           "dataSource": "Form.worker.hireDate",
           "dataSourceTypeHint": "date",
-          "left": 120,
-          "top": 242,
-          "width": 240,
+          "left": 148,
+          "top": 222,
+          "width": 216,
           "height": 26,
-          "dateFormat": "systemShort"
+          "dateFormat": "systemShort",
+          "multiline": "no"
         },
         "LLbl6": {
           "type": "text",
           "text": "健康保険",
           "left": 20,
-          "top": 278,
-          "width": 96,
-          "height": 22
+          "top": 254,
+          "width": 124,
+          "height": 22,
+          "fontSize": 12
         },
         "LIn6": {
           "type": "input",
           "dataSource": "Form.worker.healthInsurance",
           "dataSourceTypeHint": "text",
-          "left": 120,
-          "top": 276,
-          "width": 240,
-          "height": 26
+          "left": 148,
+          "top": 252,
+          "width": 216,
+          "height": 26,
+          "multiline": "no"
         },
         "LLbl7": {
           "type": "text",
           "text": "年金保険",
           "left": 20,
-          "top": 312,
-          "width": 96,
-          "height": 22
+          "top": 284,
+          "width": 124,
+          "height": 22,
+          "fontSize": 12
         },
         "LIn7": {
           "type": "input",
           "dataSource": "Form.worker.pensionInsurance",
           "dataSourceTypeHint": "text",
-          "left": 120,
-          "top": 310,
-          "width": 240,
-          "height": 26
+          "left": 148,
+          "top": 282,
+          "width": 216,
+          "height": 26,
+          "multiline": "no"
         },
         "LLbl8": {
           "type": "text",
           "text": "雇用保険",
           "left": 20,
-          "top": 346,
-          "width": 96,
-          "height": 22
+          "top": 314,
+          "width": 124,
+          "height": 22,
+          "fontSize": 12
         },
         "LIn8": {
           "type": "input",
           "dataSource": "Form.worker.employmentInsurance",
           "dataSourceTypeHint": "text",
-          "left": 120,
-          "top": 344,
-          "width": 240,
-          "height": 26
+          "left": 148,
+          "top": 312,
+          "width": 216,
+          "height": 26,
+          "multiline": "no"
         },
         "LLbl9": {
           "type": "text",
           "text": "雇用保険被保険者番号",
           "left": 20,
-          "top": 380,
-          "width": 96,
-          "height": 22
+          "top": 344,
+          "width": 124,
+          "height": 22,
+          "fontSize": 12
         },
         "LIn9": {
           "type": "input",
           "dataSource": "Form.worker.employmentInsuranceNumber",
           "dataSourceTypeHint": "text",
-          "left": 120,
-          "top": 378,
-          "width": 240,
-          "height": 26
+          "left": 148,
+          "top": 342,
+          "width": 216,
+          "height": 26,
+          "multiline": "no"
         },
         "LLbl10": {
           "type": "text",
           "text": "建退共手帳所有の有無",
           "left": 20,
-          "top": 414,
-          "width": 96,
-          "height": 22
+          "top": 374,
+          "width": 124,
+          "height": 22,
+          "fontSize": 12
         },
         "LIn10": {
           "type": "input",
           "dataSource": "Form.worker.kentaiBook",
           "dataSourceTypeHint": "text",
-          "left": 120,
-          "top": 412,
-          "width": 240,
-          "height": 26
+          "left": 148,
+          "top": 372,
+          "width": 216,
+          "height": 26,
+          "multiline": "no"
         },
         "LLbl11": {
           "type": "text",
           "text": "最近の健康診断日",
           "left": 20,
-          "top": 448,
-          "width": 96,
-          "height": 22
+          "top": 404,
+          "width": 124,
+          "height": 22,
+          "fontSize": 12
         },
         "LIn11": {
           "type": "input",
           "dataSource": "Form.worker.lastCheckupDate",
           "dataSourceTypeHint": "date",
-          "left": 120,
-          "top": 446,
-          "width": 240,
+          "left": 148,
+          "top": 402,
+          "width": 216,
           "height": 26,
-          "dateFormat": "systemShort"
+          "dateFormat": "systemShort",
+          "multiline": "no"
         },
         "LLbl12": {
           "type": "text",
           "text": "血圧(下)",
-          "left": 20,
-          "top": 482,
-          "width": 96,
-          "height": 22
+          "left": 380,
+          "top": 368,
+          "width": 124,
+          "height": 22,
+          "fontSize": 12
         },
         "LIn12": {
           "type": "input",
           "dataSource": "Form.worker.bpLow",
           "dataSourceTypeHint": "text",
-          "left": 120,
-          "top": 480,
-          "width": 240,
-          "height": 26
+          "left": 508,
+          "top": 366,
+          "width": 212,
+          "height": 26,
+          "multiline": "no"
         },
         "LLbl13": {
           "type": "text",
           "text": "血圧(上)",
-          "left": 20,
-          "top": 516,
-          "width": 96,
-          "height": 22
+          "left": 380,
+          "top": 398,
+          "width": 124,
+          "height": 22,
+          "fontSize": 12
         },
         "LIn13": {
           "type": "input",
           "dataSource": "Form.worker.bpHigh",
           "dataSourceTypeHint": "text",
-          "left": 120,
-          "top": 514,
-          "width": 240,
-          "height": 26
+          "left": 508,
+          "top": 396,
+          "width": 212,
+          "height": 26,
+          "multiline": "no"
         },
         "LLbl14": {
           "type": "text",
           "text": "血液型",
-          "left": 20,
-          "top": 550,
-          "width": 96,
-          "height": 22
+          "left": 380,
+          "top": 428,
+          "width": 124,
+          "height": 22,
+          "fontSize": 12
         },
         "LIn14": {
           "type": "input",
           "dataSource": "Form.worker.bloodType",
           "dataSourceTypeHint": "text",
-          "left": 120,
-          "top": 548,
-          "width": 240,
-          "height": 26
+          "left": 508,
+          "top": 426,
+          "width": 212,
+          "height": 26,
+          "multiline": "no"
         },
         "LLbl15": {
           "type": "text",
           "text": "特殊健康診断日",
-          "left": 20,
-          "top": 584,
-          "width": 96,
-          "height": 22
+          "left": 380,
+          "top": 458,
+          "width": 124,
+          "height": 22,
+          "fontSize": 12
         },
         "LIn15": {
           "type": "input",
           "dataSource": "Form.worker.specialCheckupDate",
           "dataSourceTypeHint": "date",
-          "left": 120,
-          "top": 582,
-          "width": 240,
+          "left": 508,
+          "top": 456,
+          "width": 212,
           "height": 26,
-          "dateFormat": "systemShort"
+          "dateFormat": "systemShort",
+          "multiline": "no"
         },
         "LLbl16": {
           "type": "text",
           "text": "特殊健康診断種類",
-          "left": 20,
-          "top": 618,
-          "width": 96,
-          "height": 22
+          "left": 380,
+          "top": 488,
+          "width": 124,
+          "height": 22,
+          "fontSize": 12
         },
         "LIn16": {
           "type": "input",
           "dataSource": "Form.worker.specialCheckupType",
           "dataSourceTypeHint": "text",
-          "left": 120,
-          "top": 616,
-          "width": 240,
-          "height": 26
+          "left": 508,
+          "top": 486,
+          "width": 212,
+          "height": 26,
+          "multiline": "no"
         },
         "LLbl17": {
           "type": "text",
           "text": "現住所郵便番号",
-          "left": 20,
-          "top": 652,
-          "width": 96,
-          "height": 22
+          "left": 380,
+          "top": 518,
+          "width": 124,
+          "height": 22,
+          "fontSize": 12
         },
         "LIn17": {
           "type": "input",
           "dataSource": "Form.worker.postalCode",
           "dataSourceTypeHint": "text",
-          "left": 120,
-          "top": 650,
-          "width": 240,
-          "height": 26
+          "left": 508,
+          "top": 516,
+          "width": 212,
+          "height": 26,
+          "multiline": "no"
         },
         "LLbl18": {
           "type": "text",
           "text": "現住所",
-          "left": 20,
-          "top": 686,
-          "width": 96,
-          "height": 22
+          "left": 380,
+          "top": 548,
+          "width": 124,
+          "height": 22,
+          "fontSize": 12
         },
         "LIn18": {
           "type": "input",
           "dataSource": "Form.worker.address",
           "dataSourceTypeHint": "text",
-          "left": 120,
-          "top": 684,
-          "width": 240,
-          "height": 26
+          "left": 508,
+          "top": 546,
+          "width": 212,
+          "height": 26,
+          "multiline": "no"
         },
         "LLbl19": {
           "type": "text",
           "text": "現住所TEL",
-          "left": 20,
-          "top": 720,
-          "width": 96,
-          "height": 22
+          "left": 380,
+          "top": 578,
+          "width": 124,
+          "height": 22,
+          "fontSize": 12
         },
         "LIn19": {
           "type": "input",
           "dataSource": "Form.worker.addressTel",
           "dataSourceTypeHint": "text",
-          "left": 120,
-          "top": 718,
-          "width": 240,
-          "height": 26
+          "left": 508,
+          "top": 576,
+          "width": 212,
+          "height": 26,
+          "multiline": "no"
         },
         "RLbl0": {
           "type": "text",
           "text": "家族連絡先",
           "left": 380,
           "top": 74,
-          "width": 96,
-          "height": 22
+          "width": 124,
+          "height": 22,
+          "fontSize": 12
         },
         "RIn0": {
           "type": "input",
           "dataSource": "Form.worker.familyContact",
           "dataSourceTypeHint": "text",
-          "left": 480,
+          "left": 508,
           "top": 72,
-          "width": 240,
-          "height": 26
+          "width": 212,
+          "height": 26,
+          "multiline": "no"
         },
         "RLbl1": {
           "type": "text",
           "text": "家族連絡先TEL",
           "left": 380,
-          "top": 108,
-          "width": 96,
-          "height": 22
+          "top": 104,
+          "width": 124,
+          "height": 22,
+          "fontSize": 12
         },
         "RIn1": {
           "type": "input",
           "dataSource": "Form.worker.familyTel",
           "dataSourceTypeHint": "text",
-          "left": 480,
-          "top": 106,
-          "width": 240,
-          "height": 26
+          "left": 508,
+          "top": 102,
+          "width": 212,
+          "height": 26,
+          "multiline": "no"
         },
         "RLbl2": {
           "type": "text",
           "text": "特記事項",
           "left": 380,
-          "top": 142,
-          "width": 96,
-          "height": 22
+          "top": 134,
+          "width": 124,
+          "height": 22,
+          "fontSize": 12
         },
         "RIn2": {
           "type": "input",
           "dataSource": "Form.worker.note",
           "dataSourceTypeHint": "text",
-          "left": 480,
-          "top": 140,
-          "width": 240,
-          "height": 52,
+          "left": 508,
+          "top": 132,
+          "width": 212,
+          "height": 40,
           "multiline": "yes",
           "wordwrap": "normal"
         },
@@ -460,18 +505,19 @@
           "type": "text",
           "text": "雇入職長特別教育",
           "left": 380,
-          "top": 202,
-          "width": 96,
-          "height": 22
+          "top": 178,
+          "width": 124,
+          "height": 22,
+          "fontSize": 12
         },
         "RIn3": {
           "type": "input",
           "dataSource": "Form.worker.foremanEducation",
           "dataSourceTypeHint": "text",
-          "left": 480,
-          "top": 200,
-          "width": 240,
-          "height": 64,
+          "left": 508,
+          "top": 176,
+          "width": 212,
+          "height": 44,
           "multiline": "yes",
           "wordwrap": "normal"
         },
@@ -479,18 +525,19 @@
           "type": "text",
           "text": "技能講習",
           "left": 380,
-          "top": 274,
-          "width": 96,
-          "height": 22
+          "top": 226,
+          "width": 124,
+          "height": 22,
+          "fontSize": 12
         },
         "RIn4": {
           "type": "input",
           "dataSource": "Form.worker.skillTraining",
           "dataSourceTypeHint": "text",
-          "left": 480,
-          "top": 272,
-          "width": 240,
-          "height": 64,
+          "left": 508,
+          "top": 224,
+          "width": 212,
+          "height": 44,
           "multiline": "yes",
           "wordwrap": "normal"
         },
@@ -498,18 +545,19 @@
           "type": "text",
           "text": "免許",
           "left": 380,
-          "top": 346,
-          "width": 96,
-          "height": 22
+          "top": 274,
+          "width": 124,
+          "height": 22,
+          "fontSize": 12
         },
         "RIn5": {
           "type": "input",
           "dataSource": "Form.worker.license",
           "dataSourceTypeHint": "text",
-          "left": 480,
-          "top": 344,
-          "width": 240,
-          "height": 52,
+          "left": 508,
+          "top": 272,
+          "width": 212,
+          "height": 40,
           "multiline": "yes",
           "wordwrap": "normal"
         },
@@ -517,18 +565,19 @@
           "type": "text",
           "text": "備考",
           "left": 380,
-          "top": 406,
-          "width": 96,
-          "height": 22
+          "top": 318,
+          "width": 124,
+          "height": 22,
+          "fontSize": 12
         },
         "RIn6": {
           "type": "input",
           "dataSource": "Form.worker.remarks",
           "dataSourceTypeHint": "text",
-          "left": 480,
-          "top": 404,
-          "width": 240,
-          "height": 64,
+          "left": 508,
+          "top": 316,
+          "width": 212,
+          "height": 44,
           "multiline": "yes",
           "wordwrap": "normal"
         },
@@ -536,7 +585,7 @@
           "type": "text",
           "text": "現場（入場）",
           "left": 20,
-          "top": 760,
+          "top": 620,
           "width": 200,
           "height": 22
         },
@@ -545,7 +594,7 @@
           "dataSource": "Form.entryCount",
           "dataSourceTypeHint": "text",
           "left": 620,
-          "top": 760,
+          "top": 620,
           "width": 80,
           "height": 24,
           "enterable": false,
@@ -557,9 +606,9 @@
         "entryList": {
           "type": "listbox",
           "left": 20,
-          "top": 786,
+          "top": 646,
           "width": 680,
-          "height": 120,
+          "height": 105,
           "resizingMode": "legacy",
           "currentItemSource": "Form.selectedEntry",
           "events": [
@@ -619,7 +668,7 @@
           "type": "button",
           "text": "保存",
           "left": 20,
-          "top": 918,
+          "top": 761,
           "width": 80,
           "height": 32,
           "method": "ObjectMethods/btnSave.4dm",
@@ -631,7 +680,7 @@
           "type": "button",
           "text": "閉じる",
           "left": 620,
-          "top": 918,
+          "top": 761,
           "width": 80,
           "height": 32,
           "action": "cancel"
