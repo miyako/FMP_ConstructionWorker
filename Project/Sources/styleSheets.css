@@ -13,7 +13,7 @@
 	.uiText, text.uiText { stroke: #1A1A1A; }
 	.uiInput, input.uiInput { fill: #FFFFFF; stroke: #1A1A1A; }
 	.uiReadout, input.uiReadout { stroke: #6B7A8C; }
-	.uiList, listbox.uiList { fill: #FFFFFF; stroke: #C8CBD0; }
+	.uiList, listbox.uiList { fill: #FFFFFF; stroke: #1A1A1A; }
 }
 
 @media (prefers-color-scheme: dark) {
@@ -22,5 +22,5 @@
 	.uiText, text.uiText { stroke: #E0E0E0; }
 	.uiInput, input.uiInput { fill: #2A2A2A; stroke: #E0E0E0; }
 	.uiReadout, input.uiReadout { stroke: #A0A0A0; }
-	.uiList, listbox.uiList { fill: #2A2A2A; stroke: #3A3A3A; }
+	.uiList, listbox.uiList { fill: #2A2A2A; stroke: #E0E0E0; }
 }
